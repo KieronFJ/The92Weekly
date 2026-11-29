@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-11-28T23:57:19.662Z",
+  "updatedAt": "2026-11-29T02:25:14.632Z",
   "sourceCount": 9,
   "byDivision": {
     "1": [
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [],
+        "title": "Transfer news LIVE: Real Madrid target Alexis Mac Allister, Inter Milan want Paul Mendy - Transfermarkt",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdzRQVTRDY0RGVFR5TTRqYTlQWkpZaGwzV0hmNl9Cc0hrbURQeHBWcVY5N0RoV045amppd0xfR3AzT21qYjVlSmRhUTBRcGVEUURuRXlFQ0NNdTdBcFVXcF9GTXJSQVFILWVxOUtYQnljR01PLUhfUmRiTFpMY1cxQmQtNjF0RklpWHBWVU84ZENDbThpQU52Yko3d0QwU2J3bjJ6bjNtQUxxLVRpS3lmaXZBdG5zM3U0eWk3bHhMSWtna0k0?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-11-29T00:54:19.000Z",
+        "status": "Rumour"
+      },
       {
         "division": 1,
         "divisionName": "Premier League",
@@ -298,6 +309,19 @@
         "source": "Google News Championship",
         "publishedAt": "2026-11-27T18:20:57.000Z",
         "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Aston Villa"
+        ],
+        "title": "Aston Villa transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcjdXYWthZjE3ZWY0LXVtNzl0Ulg2T0ZlcEt5MnAtQURWWGpXOVlwQm53dUtxLTRBZDJNQXRSYzRDYmg5V2NsZmFjZGJVVjYtNlpXdnFqVU40U253dUppX2FqcEN5VGVlZkoxamdFakpFclFrZWFGWUxFOVRSNG1Sb3lhb2VxNW5OTHdZRHZzZGFPNUdJREFiUlYzckcyWkxTUW50TU5BMUxZeFVKMmpVVFl6SFM3S0t3cWlkUFk3UThlZmVhem80akl6S1ZVMzR4a3hYQVh4OG8xS3dFZ291OVdoeWY4MWxBeW1FbU5qd2c2QQ?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-11-27T17:59:39.000Z",
+        "status": "Loan"
       },
       {
         "division": 1,
@@ -725,19 +749,6 @@
         "source": "Google News League One",
         "publishedAt": "2026-11-26T20:11:40.000Z",
         "status": "Rumour"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
-          "Aston Villa"
-        ],
-        "title": "Aston Villa transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcjdXYWthZjE3ZWY0LXVtNzl0Ulg2T0ZlcEt5MnAtQURWWGpXOVlwQm53dUtxLTRBZDJNQXRSYzRDYmg5V2NsZmFjZGJVVjYtNlpXdnFqVU40U253dUppX2FqcEN5VGVlZkoxamdFakpFclFrZWFGWUxFOVRSNG1Sb3lhb2VxNW5OTHdZRHZzZGFPNUdJREFiUlYzckcyWkxTUW50TU5BMUxZeFVKMmpVVFl6SFM3S0t3cWlkUFk3UThlZmVhem80akl6S1ZVMzR4a3hYQVh4OG8xS3dFZ291OVdoeWY4MWxBeW1FbU5qd2c2QQ?oc=5",
-        "source": "Google News Premier League",
-        "publishedAt": "2026-11-26T20:04:32.000Z",
-        "status": "Loan"
       },
       {
         "division": 1,
@@ -16956,19 +16967,6 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
-          "Manchester United"
-        ],
-        "title": "Manchester United Reject League One Striker Loan Proposal - Football Lowdown",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT1p5QlBqYmc5dHJrX3RxQUlTaXp2Ymh3Q2diTTBtVHV5TVY4bXRkbE1wajExeG5DZm8wSnR1cTFsYXBuLWZzUDMxQklTZmtpclZsSXRtY1dVYk1USEMtc3lOM3pqY2M5cHJSSklnVGlQZzBKWHYyZGY1X1dmNFJWcTRtMXNQVHVVZXMzakEybw?oc=5",
-        "source": "Google News League One",
-        "publishedAt": "2026-09-01T07:00:00.000Z",
-        "status": "Loan"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
           "Arsenal"
         ],
         "title": "League One club in talks to sign Arsenal 20yo on loan - Yahoo Sports",
@@ -16977,6 +16975,19 @@
         "source": "Google News League One",
         "publishedAt": "2026-09-01T07:00:00.000Z",
         "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Manchester United"
+        ],
+        "title": "Manchester United Reject League One Striker Loan Proposal - Football Lowdown",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT1p5QlBqYmc5dHJrX3RxQUlTaXp2Ymh3Q2diTTBtVHV5TVY4bXRkbE1wajExeG5DZm8wSnR1cTFsYXBuLWZzUDMxQklTZmtpclZsSXRtY1dVYk1USEMtc3lOM3pqY2M5cHJSSklnVGlQZzBKWHYyZGY1X1dmNFJWcTRtMXNQVHVVZXMzakEybw?oc=5",
+        "source": "Google News League One",
+        "publishedAt": "2026-09-01T07:00:00.000Z",
+        "status": "Loan"
       },
       {
         "division": 1,
@@ -16991,19 +17002,6 @@
         "source": "Google News League One",
         "publishedAt": "2026-09-01T07:00:00.000Z",
         "status": "Loan"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
-          "Tottenham"
-        ],
-        "title": "Tottenham transfer deadline day business all in one place - BBC",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYbHhySzZ4MXczQmxlQ1VHQVQ5UzVZVlZqdTc1dVQyaDVHYTFWOUpzalJWaEI0TU1wbW5tRkdQSkttRnh4eWRmVEx6aVlISnNyR21lUEJnMW5SVjVjVHZNNzE1YXUtVm8?oc=5",
-        "source": "Google News League One",
-        "publishedAt": "2026-09-01T07:00:00.000Z",
-        "status": "Rumour"
       },
       {
         "division": 1,
@@ -17031,6 +17029,19 @@
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTUd4VVA5eHlnRmZnWnE0QzkwWVpIdEx3WTgxU3A5bE15emdLczN2YU5MTTIzdFZvTDNqS2NxYU5sd2QteHFvMXBkekNEUzFyNDZfX0UzMFFaaDdQMG13aGRBSTVsNFBhS1NVdUVsQlhITW1Ia1hzZ2xueTlka2hRUHZWT3NsQ2NudU11S1VFSGtKQnVpZUl3ZUhvZUFkZ2xTd3d4TktQOE1QT1dNT2tGSmd4a0ZlZzQ?oc=5",
         "source": "Google News League Two",
+        "publishedAt": "2026-09-01T07:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Tottenham"
+        ],
+        "title": "Tottenham transfer deadline day business all in one place - BBC",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYbHhySzZ4MXczQmxlQ1VHQVQ5UzVZVlZqdTc1dVQyaDVHYTFWOUpzalJWaEI0TU1wbW5tRkdQSkttRnh4eWRmVEx6aVlISnNyR21lUEJnMW5SVjVjVHZNNzE1YXUtVm8?oc=5",
+        "source": "Google News League One",
         "publishedAt": "2026-09-01T07:00:00.000Z",
         "status": "Rumour"
       },
@@ -18073,19 +18084,6 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
-          "Manchester United"
-        ],
-        "title": "Dan Gore: League Two club made ambitious bid to sign starlet permanently - Man United News And Transfer News - The Peoples Person",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOU1WeUhyekVsR1Y0clVmbDF5TENsWnpOZUF6bklRb2g4STZ4ZGlNUXpROGtRZlRuUS1Xd09zWnRvUXM3aTNLeXc4YTduNV9jQVhnTmQ0X3JKYUF1MEVkamhsbkxfVk5lSE44T0xHWDdVSkprRmtNVTFzcHhDYnFma3dQS1BWcnp5dTJVRkhjNlRvbGprX3diMlNuZzFtR3U2enJKNnk4cm9oeUs2S1BxeTVlNk9sMEVMZlJZ?oc=5",
-        "source": "Google News League Two",
-        "publishedAt": "2026-08-28T07:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
           "Chelsea",
           "Preston North End"
         ],
@@ -18095,6 +18093,19 @@
         "source": "Google News Championship",
         "publishedAt": "2026-08-28T07:00:00.000Z",
         "status": "Loan"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Manchester United"
+        ],
+        "title": "Dan Gore: League Two club made ambitious bid to sign starlet permanently - Man United News And Transfer News - The Peoples Person",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOU1WeUhyekVsR1Y0clVmbDF5TENsWnpOZUF6bklRb2g4STZ4ZGlNUXpROGtRZlRuUS1Xd09zWnRvUXM3aTNLeXc4YTduNV9jQVhnTmQ0X3JKYUF1MEVkamhsbkxfVk5lSE44T0xHWDdVSkprRmtNVTFzcHhDYnFma3dQS1BWcnp5dTJVRkhjNlRvbGprX3diMlNuZzFtR3U2enJKNnk4cm9oeUs2S1BxeTVlNk9sMEVMZlJZ?oc=5",
+        "source": "Google News League Two",
+        "publishedAt": "2026-08-28T07:00:00.000Z",
+        "status": "Rumour"
       },
       {
         "division": 1,
@@ -18565,20 +18576,6 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
-          "Aston Villa",
-          "Doncaster Rovers"
-        ],
-        "title": "Sources: Doncaster Rovers agree deal to sign Aston Villa rising star Tommi O'Reilly - Football Insider",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQklxNkRQWDBJU1FkS0p2d2hTVWlCaTRxYmJ0REw0TktnZG9hYnhSa2xkakxoUzNPVjRKUHJELXhHN0tSQldnZEdxRlFYbmU2eE8xUXFUeWx0Q0ZOY3VsaVhja1hxclRvazFUVVlPWTAxem42SExBNklBWUVFOWxwWGs5RXdWbGU4R0tTWGR4T19uRnJ1SWE2THhFYlZWYjZYUWFyaXpkSFZ6ZW5ZbFZid3ViRTNidGJRU3hKMUhRRXFzWXBLelhF?oc=5",
-        "source": "Google News League One",
-        "publishedAt": "2026-08-25T07:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
           "Manchester City",
           "Wrexham"
         ],
@@ -18586,6 +18583,20 @@
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWUlhR1FaY3YwWXVDdEswS0RMLXY4dk9iTllQUGZfVDJ4MHQzYkx2NlNOUzdqaTNPYUEwVGpsX0JVVS12Z2NoU3U0UDdfdmxxNTdDNi1QOTAwN1RJU2w5S2Fya1JiT1JmTDM3YUU3dWZPVnFzX0ZqUFN5SklZZERpV2FMMXdETU1NQWxTejlZUl9lYzg1OXRVYzFIa2ZuTzQ?oc=5",
         "source": "Google News Championship",
+        "publishedAt": "2026-08-25T07:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Aston Villa",
+          "Doncaster Rovers"
+        ],
+        "title": "Sources: Doncaster Rovers agree deal to sign Aston Villa rising star Tommi O'Reilly - Football Insider",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQklxNkRQWDBJU1FkS0p2d2hTVWlCaTRxYmJ0REw0TktnZG9hYnhSa2xkakxoUzNPVjRKUHJELXhHN0tSQldnZEdxRlFYbmU2eE8xUXFUeWx0Q0ZOY3VsaVhja1hxclRvazFUVVlPWTAxem42SExBNklBWUVFOWxwWGs5RXdWbGU4R0tTWGR4T19uRnJ1SWE2THhFYlZWYjZYUWFyaXpkSFZ6ZW5ZbFZid3ViRTNidGJRU3hKMUhRRXFzWXBLelhF?oc=5",
+        "source": "Google News League One",
         "publishedAt": "2026-08-25T07:00:00.000Z",
         "status": "Rumour"
       },
@@ -19580,19 +19591,6 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
-          "Chelsea"
-        ],
-        "title": "Chelsea Sanction Latest League One Loan Exit Following Ishe Samuels-Smith Deal - Football Lowdown",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1hoWUIyVVh5amdoTV8xYmEtX3d6NVlxbW1VUjNaOWhJNkJVdFdfQ0QzUU05OHdJZEV4eDQ0UF80MmZBRWpLV3IwdXExb1lteDI1bUktaTJvbjFjRFY2eVpZUW51UWNiODNSc19UeFVHSGRVX2ZNZjFBSTd6clEzS3R3c2hYNmZSWmRZQWlwLVpDV3NYWHFzOUc0UXFiMHB6NVRvSWtNTW4zT1k?oc=5",
-        "source": "Google News League One",
-        "publishedAt": "2026-08-11T07:00:00.000Z",
-        "status": "Loan"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
           "Manchester City",
           "Sheffield United"
         ],
@@ -19613,6 +19611,19 @@
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYUxnblBzaWxTa3g5b1BvdTNrQTh6M3F2TWNONGZkdjdYTU8xakxVOXFtYV9BWmtZdTJ1dFRvejMxcVg1NGJsRW1nME8ySVRLQmZOS2s2RHJBeWpvSFNxY0hVTUwwLWxUZnNwUXBlRTdMOWhWaElVRnFRdVJ3ZjNUWmVaOFJZbXJhem5ROWVodUl0RGV2d2szb0htM0NJVUV5bEZCbTZGM3hhRXJ5S3RnaGlNeEZkVi1JWGlRbUpOcnNNVWpPNTJ2WWsydnJMdE0zUERTclNYaEdvSm9UcnVZ?oc=5",
         "source": "Google News Championship",
+        "publishedAt": "2026-08-11T07:00:00.000Z",
+        "status": "Loan"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Chelsea"
+        ],
+        "title": "Chelsea Sanction Latest League One Loan Exit Following Ishe Samuels-Smith Deal - Football Lowdown",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1hoWUIyVVh5amdoTV8xYmEtX3d6NVlxbW1VUjNaOWhJNkJVdFdfQ0QzUU05OHdJZEV4eDQ0UF80MmZBRWpLV3IwdXExb1lteDI1bUktaTJvbjFjRFY2eVpZUW51UWNiODNSc19UeFVHSGRVX2ZNZjFBSTd6clEzS3R3c2hYNmZSWmRZQWlwLVpDV3NYWHFzOUc0UXFiMHB6NVRvSWtNTW4zT1k?oc=5",
+        "source": "Google News League One",
         "publishedAt": "2026-08-11T07:00:00.000Z",
         "status": "Loan"
       },
@@ -20415,7 +20426,7 @@
         "title": "Tommy Watson: Leicester City sign Brighton winger on loan - BBC",
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZM3NTOHFoemhqOEFCcmNpbUkwUVZIeHl5MWZXeGEwblpma1BrZUFVZVlxY1pONVh1d2lFblpycm5NLUxVallEWUVrOGlJSm5ud2hWQzdfQmhxSzlCQmdSeGhJRWFFUTA?oc=5",
-        "source": "Google News League One",
+        "source": "Google News Championship",
         "publishedAt": "2026-08-01T07:00:00.000Z",
         "status": "Loan"
       },
@@ -22159,17 +22170,6 @@
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONUhVYTBVWkU0Z0ZtOVdQSy04SHoyX1h0ajhoSXo5UGtGUkRyc1VJalNKdGhoMUxHZEVMd1BCQ3ZoaTFvMTlxZVEyWGhQVWNWTGJwTGNucEtkM1BCSTlSQVJ2Z202a2YxZTFyWHdKRlRacDFKM0w1Q1dfeHpCc1NDOF8zQk1WTkFxczFMYUxJRnZZQTM3bDJ1R29oOFMyel9LdWowa2h0U28?oc=5",
         "source": "Google News League Two",
         "publishedAt": "2026-01-28T08:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [],
-        "title": "Winter 2026 Transfer Deadline Day: Everything you need to know - Premier League",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUVVVaVpfU2I0aHYyUkJZT3BVU2loS2tXRWRtcjdXOTE1OWp3NGQ0NUhjWDdpcllVRUJQZ2UzT1lUNVlhNXluZUhfSnE2dHVBTmQwRm9zdzZrNTRITXNmSU91Wjh5QkxWNFp0NkE5UUc5dGhjeEZJN3YzSThESnk5UTVIeklsWnJWOHAtZU5aR0pzWWFsWmZHRmhxWQ?oc=5",
-        "source": "Google News Premier League",
-        "publishedAt": "2026-01-27T08:00:00.000Z",
         "status": "Rumour"
       },
       {
@@ -24114,17 +24114,6 @@
       {
         "division": 2,
         "divisionName": "Championship",
-        "clubs": [],
-        "title": "Gateshead Secure Double EFL Signing As Club Captain Departs - Football Lowdown",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZJQmlFQVZqQlYzRy16YzdzYWV3cVloUmI1elZMUG5RdWhnZjRKSVFOSEM0bW1ZNk5RUXRPcE5rbzkwc2x3NXMtVTJ3T2FDV1YxcEN6NUlRZHZqdlJWai1vRFllZ0djR3dMTFRuRm9zdHNFOGNOVV96TTkyQllYQXliaF8wTzJNai05a2xrM0JwZw?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-11-28T12:04:56.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
         "clubs": [
           "Sheffield United",
           "Southampton"
@@ -24190,17 +24179,6 @@
         "link": "https://footballleagueworld.co.uk/birmingham-city-southampton-must-plot-move-femi-seriki/",
         "source": "Football League World",
         "publishedAt": "2026-11-28T08:00:13.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [],
-        "title": "Rangers can officially find the new Moore with transfer plans to sign £7m star - Football FanCast",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWpfeXJLRElCNWp6U1RnSldReHA3MEEwanpGQkt5QU1XSzVJaWg1QzZwMWx2ZS03Q2FlbHRZcnBucElvdkJLMWxOT2hldnlMUXVRT2YwdHp3TzdJZjJiSzl2c0Z1VEl1VFJKcktBeFBpUEpvWDd6eWpFcjh3cnBGRm5jR2tIM2RnSlNRN0R5QVJaTXc?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-11-28T06:10:12.000Z",
         "status": "Rumour"
       },
       {
@@ -24289,17 +24267,6 @@
       {
         "division": 2,
         "divisionName": "Championship",
-        "clubs": [],
-        "title": "Gateshead Secure Championship Defender Agreement - Football Lowdown",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb0RNZTJwdEl1X1BHTnp5T2l0cGZaOThKem1KYWE3Q3doYlJCdmkxY0E3QmpnMTlWN1Mwb2ljek1QM25jQTM0NDl5WmN4M3Fob1hLd0dKb2I0VlgxbjVibDhZZ0hMQ0JUYXp2SHBUc25Sc2p6VHJEVjQ0WFptWFlpdks0RQ?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-11-27T12:03:21.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
         "clubs": [
           "Birmingham City"
         ],
@@ -24381,17 +24348,6 @@
       {
         "division": 2,
         "divisionName": "Championship",
-        "clubs": [],
-        "title": "Adam Murray Makes Transfer Admission On Boreham Wood Star - Football Lowdown",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdUhMTnR1T3p2WERoM3lyNURiZll5WkIzUVpyM0xtaWVBN19zWkdKMHMzMmRxRTdremxBaVVpaHlRNGFnelNZTExQUkVXdG02bTBEVjBfaTlEckZobUsxbEdEUllNTHhTaGdlSl8wZzMxM0d0Rms1MzlLdjdkRDBFYmVCRVRFZnJwZDhFaHpUTQ?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-11-27T07:33:18.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
         "clubs": [
           "Derby County"
         ],
@@ -24401,17 +24357,6 @@
         "source": "Google News Championship",
         "publishedAt": "2026-11-26T18:58:03.000Z",
         "status": "Loan"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [],
-        "title": "Championship news, transfer latest and gossip plus EFL updates from League One and League Two - Sky Sports",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb2VkdWxmNGtNRDdpWXJfbDgwakQxYmV4eE1GNDdFbmdaVy0yeGJYQTQ5MXJETXVObW1xcW1FSUFOU2NxRU5ydzQzalk2REJ3YjRzdEFCNjRIbktsWmh5a1pGZ0JNUDdxa2ZYMW5qZnY0NGlBbE1PRFJ6NXpUWVJhUVpTUWhwOG1NRFQwamFpU0VMam9kakR3ZHRYSHhhajJBcGowSzgxTHJDYWxXRkFQbktRZFVfRW9xU18tQmt3bWtGVnpGcXRLVEFwa2o2REx3TVpWeDRrdE9hNmRIZ1lz?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-11-26T16:44:23.000Z",
-        "status": "Rumour"
       },
       {
         "division": 2,
@@ -27162,17 +27107,6 @@
         "link": "https://footballleagueworld.co.uk/birmingham-must-target-gudjohnsen-better-conversion-than-haaland/",
         "source": "Football League World",
         "publishedAt": "2026-11-12T08:00:13.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [],
-        "title": "EFL Championship Transfer Record - news.bet365.com",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXBqa2NCM3JzUjFpazlTZXBvMFR0OVFvTDA5MGtPNWxHY3NRZ1A5TDR1eTZXWDJnbndpdEFWdDVPZllsRjdsZ003SF9Fa21TVjlIMFl4Sm9JVkQybEoxTjl2ZC1SZ2N0ZDZPUTVhSk14QkoxcXJPRWplSGZBUjc4X2FjcE5OaHd5T3o5R3hoN1dwMUdISElsNUZVT21jNFdv?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-11-12T08:00:00.000Z",
         "status": "Rumour"
       },
       {
@@ -38840,17 +38774,6 @@
       {
         "division": 2,
         "divisionName": "Championship",
-        "clubs": [],
-        "title": "All 24 EFL Championship clubs' summer transfer window ranked from worst to best - Football League World",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdVA5STFWMU5Ycmg0bi1NNmVJTldhVi00TExhNUJSc0ZMVE1KeE1LMENXS3EwWWlpT3l3RUhBVW13R2FzOXp3QW5DSGM2NGdFVWtrQ094VXM0RS12UVVpVjlUVXFGSGl3SzFoaUhYR0xzWkYzOUJvNkRlSUZpbm5ucng3WTZMOXdILW9FRVM4cnM1LUxpcVJoS0RRZmxpbmxKSTFmRlNqVkZaR1FydnB1eXE4QQ?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-09-03T07:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
         "clubs": [
           "Middlesbrough",
           "Leyton Orient"
@@ -38946,44 +38869,6 @@
       {
         "division": 2,
         "divisionName": "Championship",
-        "clubs": [],
-        "title": "Every completed Championship transfer this summer & who has spent the most money - Sports & Betting News - bet365",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNDBkUnVESWtiQWVBaUdDN29idmg2MnVRQk1uNmIwUDhhdzBMT2hHN20yaWs3MFhXaURPZ2oxMy1WTFdPT0ZZa0VGaE9YNTRDdURuTGZLd2I3QzVaazZLaWQ2VzR0TVlOOWZJTGZDcGtnVElULU0yWW0yUm5QQkRsbkw0bV92RkdEZzYxdEprRUkzdW5DZ0RGV3VvVnBQZmRHVDdETlJUY2s2XzdfQUVjRjU2QWZEd3hPSzEwX3Z6SS1ONnJkX1RwaHlTQWZXQnkzV2Zjb3pFcw?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-09-02T07:00:00.000Z",
-        "status": "Confirmed"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [
-          "Bristol City",
-          "Oxford United"
-        ],
-        "title": "Brian De Keersmaecker: Bristol City sign Oxford United midfielder on loan - BBC",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPUUY3Y0FSSTByVk1iYkZXcE5hZmtBSWNxY0NrUkMzMGVsTzlfRU8zMVl2TllGbC02cEtodzF1bVpkUnhyZExlS0tKWnNrX0hURkZmdGtpMzJ0bWtYZXh0bFRINnk3dFE?oc=5",
-        "source": "Google News League One",
-        "publishedAt": "2026-09-02T07:00:00.000Z",
-        "status": "Loan"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [
-          "Wrexham"
-        ],
-        "title": "Seven Signed, 13 Leave: The Story of Wrexham’s Crazy Summer Transfer Window - Sports Illustrated",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc19mbVpSX1BJYjR5TGtqcjBfUzdJQnhqTmU1WmI0ZXIzM0x0b0hYWS1TaEpXZ1ZqRkNNVjY0LU9ZZWxlRnhVNkF5OVM3NHN0UkdrNEJ2ZUE1eThPWm9qcEw4WEFqUVp1d2kzOVJwRG9WQ05wWmYtTWo5eDdGdVpCdmhtSWFDVC1mNTJEeQ?oc=5",
-        "source": "Google News League Two",
-        "publishedAt": "2026-09-02T07:00:00.000Z",
-        "status": "Confirmed"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
         "clubs": [
           "Swansea City"
         ],
@@ -39011,6 +38896,19 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [
+          "Wrexham"
+        ],
+        "title": "Seven Signed, 13 Leave: The Story of Wrexham’s Crazy Summer Transfer Window - Sports Illustrated",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc19mbVpSX1BJYjR5TGtqcjBfUzdJQnhqTmU1WmI0ZXIzM0x0b0hYWS1TaEpXZ1ZqRkNNVjY0LU9ZZWxlRnhVNkF5OVM3NHN0UkdrNEJ2ZUE1eThPWm9qcEw4WEFqUVp1d2kzOVJwRG9WQ05wWmYtTWo5eDdGdVpCdmhtSWFDVC1mNTJEeQ?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-09-02T07:00:00.000Z",
+        "status": "Confirmed"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [
           "Queens Park Rangers"
         ],
         "title": "Julien Stephan must deliver as QPR look ready to kick on after impressive summer transfer window - The72",
@@ -39019,6 +38917,20 @@
         "source": "Google News Championship",
         "publishedAt": "2026-09-02T07:00:00.000Z",
         "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [
+          "Bristol City",
+          "Oxford United"
+        ],
+        "title": "Brian De Keersmaecker: Bristol City sign Oxford United midfielder on loan - BBC",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPUUY3Y0FSSTByVk1iYkZXcE5hZmtBSWNxY0NrUkMzMGVsTzlfRU8zMVl2TllGbC02cEtodzF1bVpkUnhyZExlS0tKWnNrX0hURkZmdGtpMzJ0bWtYZXh0bFRINnk3dFE?oc=5",
+        "source": "Google News League One",
+        "publishedAt": "2026-09-02T07:00:00.000Z",
+        "status": "Loan"
       },
       {
         "division": 2,
@@ -39234,11 +39146,11 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [
-          "Bolton Wanderers"
+          "Burnley"
         ],
-        "title": "TRANSFER TRACKER | Every done deal in the Championship so far this summer - The Bolton News",
+        "title": "Burnley: Defender Igor Julio and forward Largie Ramazani arrive - BBC",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSG1ldkhvNGhBYzIzNmd3WFFGSXBCeFpsLTI2RHljazNXaVAtUlhGN3lBNVBJcE9fOGF1di02dGlva1RsczhlZXY1eTQ0YXk2LTd4V1JfMTNVaWpCa284N24wTFlVN0ZaeXROX0lvRHU5LWc1UWFOVU0wMElibEJCTXdYcWxMZ2VyVWxVMFhreFI0czlmdllvdk9XYmV5UlQ2S2c?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOVzRCLUpsNjlYaTVOQzFTcm5QUUJRU0hrU2tNeUJjcF9pQ1V1Q2ZPVmdSZi02VVNyZGFmYUNIX1M1TUJxRDF4OUhGdXRHOVpUbFlsQnJpVUNVV1RmQ2NWVmVZcU9UYlk?oc=5",
         "source": "Google News Championship",
         "publishedAt": "2026-09-01T07:00:00.000Z",
         "status": "Rumour"
@@ -39246,12 +39158,10 @@
       {
         "division": 2,
         "divisionName": "Championship",
-        "clubs": [
-          "Burnley"
-        ],
-        "title": "Burnley: Defender Igor Julio and forward Largie Ramazani arrive - BBC",
+        "clubs": [],
+        "title": "Deadline Day Live: All the latest Saints breaking transfer news and rumours - Daily Echo",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOVzRCLUpsNjlYaTVOQzFTcm5QUUJRU0hrU2tNeUJjcF9pQ1V1Q2ZPVmdSZi02VVNyZGFmYUNIX1M1TUJxRDF4OUhGdXRHOVpUbFlsQnJpVUNVV1RmQ2NWVmVZcU9UYlk?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGJYeGxXV251NDNUeEEzWmM0ZHh2U3JENkNNRVZpbkxHRUJFc004dm5mcFhLMzZ5THgwUzZQUnRpbEF1OGdzcmFpTVExSmNnQnU1MHdLdmJaT29tc0QyNmdyUkdvNEliUy1NeUltbnVCSEhzUl81akhQRzZOZUdZSHF6LW92R1NrNnRxeFU4V3hzQ3YtYWgxT0lXWnlLZEZqTUdZOQ?oc=5",
         "source": "Google News Championship",
         "publishedAt": "2026-09-01T07:00:00.000Z",
         "status": "Rumour"
@@ -39265,6 +39175,30 @@
         "title": "Watford transfer news: Stephy Mavididi, Soumaila Coulibaly and Myron Boadu arrive - BBC",
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsdjVneFlidGZtMHZsaUdibkFBZFhUWHlFTDl4NEphUDA1VEstRVJVc3FkVlpOVHpldF9qOGJrMDRQWWMxbnJibjJoY1g4aVFtbXRYNXdKbDJLNUdhOWt2b2lpQWYyMVk?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-09-01T07:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [],
+        "title": "Rangers star Connor Barron wanted by Championship side hours before EFL deadline - The Scottish Sun",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUC02ai1qSUtVOGhWOGZ1d1k0dGM0TWVZS21JUks3bnRsX25uWkZVTlluMmpEYmVPWTVOQzc4N2ZCb0U2RWZJaWowdEp0ZEwxTzBfVjhDY3RmZW01Q1l3Y0R4OGJseUthdnEwbVRrajRkLVVfSUx0aUlIMDN1Q3k5d1o3SUFXLWtWdHBTY3ZKdE05TkFjUmt3S1NUN2ZMYktwdUlrSmFn?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-09-01T07:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [
+          "Bolton Wanderers"
+        ],
+        "title": "TRANSFER TRACKER | Every done deal in the Championship so far this summer - The Bolton News",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSG1ldkhvNGhBYzIzNmd3WFFGSXBCeFpsLTI2RHljazNXaVAtUlhGN3lBNVBJcE9fOGF1di02dGlva1RsczhlZXY1eTQ0YXk2LTd4V1JfMTNVaWpCa284N24wTFlVN0ZaeXROX0lvRHU5LWc1UWFOVU0wMElibEJCTXdYcWxMZ2VyVWxVMFhreFI0czlmdllvdk9XYmV5UlQ2S2c?oc=5",
         "source": "Google News Championship",
         "publishedAt": "2026-09-01T07:00:00.000Z",
         "status": "Rumour"
@@ -39438,7 +39372,7 @@
         ],
         "title": "Henrik Meister: Derby sign Danish forward on loan from Pisa - BBC",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwRmxTWDlGV3RkU0tZVHloSlUxVHM3YktfUlBLRmo1WlNXb1RfQldlZG5tMXY2TlEwdUZSTFBxN1BxQXE0S2E2aWpNakk1SGRiaS1sbHBVbWVLajR6RDBEQ1g5QnRjNnc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3ajJOdDREeUJGUUdveXA5WXBEX3lVbmZ3ZE5CYXItQWZ2b3BBTVZFeEtZcHIyNFdLU2F1cVBkNjJQeEdYY0pWazFGam9ZZS10eksxWFVMWEVkU096UkoxZFFJOVNRMTdvbHc?oc=5",
         "source": "Google News Championship",
         "publishedAt": "2026-08-30T07:00:00.000Z",
         "status": "Loan"
@@ -39451,8 +39385,8 @@
         ],
         "title": "Henrik Meister: Derby sign Danish forward on loan from Pisa - BBC",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3ajJOdDREeUJGUUdveXA5WXBEX3lVbmZ3ZE5CYXItQWZ2b3BBTVZFeEtZcHIyNFdLU2F1cVBkNjJQeEdYY0pWazFGam9ZZS10eksxWFVMWEVkU096UkoxZFFJOVNRMTdvbHc?oc=5",
-        "source": "Google News Premier League",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwRmxTWDlGV3RkU0tZVHloSlUxVHM3YktfUlBLRmo1WlNXb1RfQldlZG5tMXY2TlEwdUZSTFBxN1BxQXE0S2E2aWpNakk1SGRiaS1sbHBVbWVLajR6RDBEQ1g5QnRjNnc?oc=5",
+        "source": "Google News Championship",
         "publishedAt": "2026-08-30T07:00:00.000Z",
         "status": "Loan"
       },
@@ -39626,13 +39560,12 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [
-          "Wrexham",
-          "Milton Keynes Dons"
+          "Wolverhampton Wanderers"
         ],
-        "title": "Ryan Barnett: MK Dons sign midfielder on loan from Wrexham - BBC",
+        "title": "Jordan James: Wolves sign Wales midfielder from Rennes on loan - BBC",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mLXFneGNFenZOTWQteUx2MXlIMzFybzJNR3NEZDF2anBPdzF1bnNWX3ljNTNqdTloNHY2UUljYW1Mb3laY1c3ZUFLdDVMZGswZnM0a3loYVMycGg2YXRkYVR3UVhPSUE?oc=5",
-        "source": "Google News League One",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LZ2xMTFYwai1mTmtRTHk2NV9QUEhkdlN4ZzVZWXAzbGdBMjRRLTRPdVQ0VnhUVGxqNGFXMm1hYVhGR1ljUHpqZ3Zod2h4VzBoSkU1WVRKZzR5cEdKSE1fbzRpQUNyQ0RTVFE?oc=5",
+        "source": "Google News Championship",
         "publishedAt": "2026-08-20T07:00:00.000Z",
         "status": "Loan"
       },
@@ -39640,11 +39573,12 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [
-          "Wolverhampton Wanderers"
+          "Wrexham",
+          "Milton Keynes Dons"
         ],
-        "title": "Jordan James: Wolves sign Wales midfielder from Rennes on loan - BBC",
+        "title": "Ryan Barnett: MK Dons sign midfielder on loan from Wrexham - BBC",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LZ2xMTFYwai1mTmtRTHk2NV9QUEhkdlN4ZzVZWXAzbGdBMjRRLTRPdVQ0VnhUVGxqNGFXMm1hYVhGR1ljUHpqZ3Zod2h4VzBoSkU1WVRKZzR5cEdKSE1fbzRpQUNyQ0RTVFE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mLXFneGNFenZOTWQteUx2MXlIMzFybzJNR3NEZDF2anBPdzF1bnNWX3ljNTNqdTloNHY2UUljYW1Mb3laY1c3ZUFLdDVMZGswZnM0a3loYVMycGg2YXRkYVR3UVhPSUE?oc=5",
         "source": "Google News League One",
         "publishedAt": "2026-08-20T07:00:00.000Z",
         "status": "Loan"
@@ -39742,6 +39676,17 @@
         "source": "Google News Championship",
         "publishedAt": "2026-08-18T07:00:00.000Z",
         "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [],
+        "title": "SWFC News: Championship club 'agrees' loan deal to sign former Wednesday star Musaba - The Star",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT0ZPSnlNbFpmcFV6Q2ZIUEs2YzhockZNd0lLTF9OZ3BvX2xNUDJtWlhKY1h3MlRpQ3FPQnFjeHVjNlhQWUh3RU5LaWtPZ2xnTFVXQVJkVnZUcDhPcWxIU3liWkcxVTVDRkhpNEh3MzVCYmxuaHJDb2V1bTU1amVreGxLU09lZTBCa2RwSW1kZVlzRGZFT2NVRmhuRlYyQTNMcmptaTFucGprelEzRFBrNG1XdHlaOUNnV19UX1FpQXg?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-08-17T07:00:00.000Z",
+        "status": "Loan"
       },
       {
         "division": 2,
@@ -39992,20 +39937,6 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [
-          "Lincoln City",
-          "Colchester United"
-        ],
-        "title": "Oscar Thorn: Colchester United re-sign midfielder from Lincoln City - BBC",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOZzRzMTk2Y0pUOGl1VEd2YVhWMU00TWhIV1FaY2dUTHNPNmUyRllONmpCX1ZFM0pHQnlqeDdLUkxJS1pxT3RfVzRDTkVnRmk3bFRGajFkVXNFZDluMUlpdzNlOW91X0JTeGc?oc=5",
-        "source": "Google News League Two",
-        "publishedAt": "2026-08-07T07:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [
           "Charlton Athletic",
           "Lincoln City"
         ],
@@ -40015,6 +39946,20 @@
         "source": "Google News Championship",
         "publishedAt": "2026-08-07T07:00:00.000Z",
         "status": "Loan"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [
+          "Lincoln City",
+          "Colchester United"
+        ],
+        "title": "Oscar Thorn: Colchester United re-sign midfielder from Lincoln City - BBC",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOZzRzMTk2Y0pUOGl1VEd2YVhWMU00TWhIV1FaY2dUTHNPNmUyRllONmpCX1ZFM0pHQnlqeDdLUkxJS1pxT3RfVzRDTkVnRmk3bFRGajFkVXNFZDluMUlpdzNlOW91X0JTeGc?oc=5",
+        "source": "Google News League Two",
+        "publishedAt": "2026-08-07T07:00:00.000Z",
+        "status": "Rumour"
       },
       {
         "division": 2,
@@ -40131,19 +40076,6 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [
-          "West Ham United"
-        ],
-        "title": "The 10 most expensive transfers in Championship history, as West Ham look set to dominate with new arrivals - West Ham World",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMFh1WTlPaThrQUxWbDhvWFZQSkJ1S3NSRGpTRm1JcmxHVzBkYTU4Sm0zNG81M2lBUGN2cWtWNnBMRHRHczl6TmdwRGd3LWxsb0RRZmV4eEE3c1ZzVDE3T2lEOHQ0MHpXdDFBUGd0YVdSMV96Q2ZaNjkxY1JmVjlRdDBKUEpSUXVSZDhpbXhrMDhhcUxxYS1zYmJza3k?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-08-05T07:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [
           "Lincoln City"
         ],
         "title": "Lincoln City: Imps sign Mason Melia on loan and agree new deals with trio - BBC",
@@ -40162,6 +40094,19 @@
         "title": "Ex-Bristol City loan pair reportedly set for medicals as Robins' Championship rivals agree deals - Bristol Live",
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFRubUxPdjV0MHZaV3NWQWFzN3hWX2xHLTN2Rm9YSEhsczJvakhna1gyWlVUWU1CcGMzRnp5NjJIdi01NzlpQkdpdGtRSjFZMDVGZWpXOU1pWEFKSURjeGw2ZmVXODgwUV9JZXFibHRQUXlfR1pyV0o4M1VIYWUtS2QwM3l0cGtRR3IxU0JpanBsb1FQeXlnUQ?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-08-05T07:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [
+          "West Ham United"
+        ],
+        "title": "The 10 most expensive transfers in Championship history, as West Ham look set to dominate with new arrivals - West Ham World",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMFh1WTlPaThrQUxWbDhvWFZQSkJ1S3NSRGpTRm1JcmxHVzBkYTU4Sm0zNG81M2lBUGN2cWtWNnBMRHRHczl6TmdwRGd3LWxsb0RRZmV4eEE3c1ZzVDE3T2lEOHQ0MHpXdDFBUGd0YVdSMV96Q2ZaNjkxY1JmVjlRdDBKUEpSUXVSZDhpbXhrMDhhcUxxYS1zYmJza3k?oc=5",
         "source": "Google News Championship",
         "publishedAt": "2026-08-05T07:00:00.000Z",
         "status": "Rumour"
@@ -40236,21 +40181,6 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [
-          "Middlesbrough",
-          "Preston North End",
-          "Leicester City"
-        ],
-        "title": "Preston North End Line Up Move For Middlesbrough Linked Leicester City Midfielder - Football Lowdown",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeVUzZXVqeDZyRFN2TGV1MS1oYVJBQUdxQzUtNmNRd08wNUVuTldFLTZJNnZQUWdlSW9qdXYtdVdidkZhdU12a29WT29DM0dEUWx0Y2RRYTFtYlBTS2tkVnBmOTJtV2lMM3JWdG5wTHdGVmVObWVzQjE0NWVmWl9qcmRpeHN1NHN6ckNuU2tsUVB1OVNXQkx6VnBEZFF2ZG1aa2t6a2ZiOEVMbmFmSzJZ?oc=5",
-        "source": "Google News League One",
-        "publishedAt": "2026-08-03T07:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [
           "Swansea City"
         ],
         "title": "Swansea City transfer news: Swans seal loan swoop for Benfica's Tiago Parente - BBC",
@@ -40270,6 +40200,21 @@
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fS3paOW05Z21RVjhfN19MX2FrTlRHd3J0MXcwa0pjVVEzQ0g5TncwdkJndFExMDh6LURiaW92STk0YklGNVhqZXA2QjIyOE9YZ2R1YWNIYllhRU80QURmRkNWT2Vub1hKQVE?oc=5",
         "source": "Google News Championship",
+        "publishedAt": "2026-08-03T07:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [
+          "Middlesbrough",
+          "Preston North End",
+          "Leicester City"
+        ],
+        "title": "Preston North End Line Up Move For Middlesbrough Linked Leicester City Midfielder - Football Lowdown",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeVUzZXVqeDZyRFN2TGV1MS1oYVJBQUdxQzUtNmNRd08wNUVuTldFLTZJNnZQUWdlSW9qdXYtdVdidkZhdU12a29WT29DM0dEUWx0Y2RRYTFtYlBTS2tkVnBmOTJtV2lMM3JWdG5wTHdGVmVObWVzQjE0NWVmWl9qcmRpeHN1NHN6ckNuU2tsUVB1OVNXQkx6VnBEZFF2ZG1aa2t6a2ZiOEVMbmFmSzJZ?oc=5",
+        "source": "Google News League One",
         "publishedAt": "2026-08-03T07:00:00.000Z",
         "status": "Rumour"
       },
@@ -40310,6 +40255,19 @@
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPLXJVZV9Bb3JjdEpPeWJlNUUwRU5xX05GejRlMzBEczZmTDF5LVU4YS05ZjBsU0RYdGQ2RURYcG5aOTJ1QVBQODFnM0pFTlpHMjl1VmhGSG1XT3YyLVY5a1pna1ZXQTg?oc=5",
         "source": "Google News Championship",
         "publishedAt": "2026-08-01T07:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [
+          "Stoke City"
+        ],
+        "title": "Stoke City Seal League Two Transfer Agreement - Football Lowdown",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84WTB6VjlTQTNPeDI0WDJwTkt6RGdCYjhQc1M5ckxpNVpMVS1UWWJKbjdNd0pkRGNYWlN4Q2xadEUzdkZtRU1sMlJNa1MzdG15Y0hua0ljWXkxRTlkTTViWHhJY0N2dnVEVURUSGJ3YW43bW85cDJYQjF2NTRHY0U?oc=5",
+        "source": "Google News League Two",
+        "publishedAt": "2026-07-31T07:00:00.000Z",
         "status": "Rumour"
       },
       {
@@ -40362,19 +40320,6 @@
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRGpIc3lfVTQ2MWljRUJyeEdjS0FkbTdhb0pDLUFMMFhkbWdKeDhrTVdMR0JEY0x3SHlKZXVaRUQxZ1FiTVFWdkthWTVQaXkwUTFYVnZWSUVnNmdQd2g0UzZBYk42V1FtTkNzNDlDaTdNWDF4V2d1Vnh4d3VNWlV5bWZaLV9FS1dTMjlpYnpzdUVUaDJnb0ZPaFpVelAzQmhiMHZMem5tNHVDRmJWUGljSU05VW9jQml1aENNbmdHZkh0UHljb2c2OFBLNnNTTHhzN05VVzhuNVI4RE1YcGdsV1p3eDRUb3daWlE?oc=5",
         "source": "Google News Championship",
-        "publishedAt": "2026-07-31T07:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [
-          "Stoke City"
-        ],
-        "title": "Stoke City Seal League Two Transfer Agreement - Football Lowdown",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84WTB6VjlTQTNPeDI0WDJwTkt6RGdCYjhQc1M5ckxpNVpMVS1UWWJKbjdNd0pkRGNYWlN4Q2xadEUzdkZtRU1sMlJNa1MzdG15Y0hua0ljWXkxRTlkTTViWHhJY0N2dnVEVURUSGJ3YW43bW85cDJYQjF2NTRHY0U?oc=5",
-        "source": "Google News League Two",
         "publishedAt": "2026-07-31T07:00:00.000Z",
         "status": "Rumour"
       },
@@ -40476,19 +40421,6 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [
-          "Portsmouth"
-        ],
-        "title": "Report: Pompey defender to join League One side as loan deal 'agreed' - Portsmouth News",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTDBVaFZ6T1BsLWF1ZVdSZ1V0OVpwM056R1NBczFuYjdlTXN3S1NQaS1yeWp3RWJrTExEdXBYaVBPbGlGa1Fnd0tVOUdyTWdUTzdzWVBwckZJMEF3RC1Kc20tNm9CMzhaWmJDZ2hhcmp6dmwtQXZCSkJSXzkxZTVCSTluNE5sRlVZT1p5a0NOTlBIeFRZVzFaa0poSEc2dk5jUldGUU1tSXA3MHhQYmtCQzZZd2gybFN5RzJFY0w0bUxOMGlD?oc=5",
-        "source": "Google News League One",
-        "publishedAt": "2026-07-28T07:00:00.000Z",
-        "status": "Loan"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [
           "Swansea City",
           "Wycombe Wanderers"
         ],
@@ -40496,6 +40428,19 @@
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUTGo4S2VrQkhjTFoyVXh2OWVEaU5VOEhpYXJDSFdvcDNYaWNPd0gzWHQyRTVIczRKRFQ3ODBINUZlSXp0XzVOZXl4aFRoUWhReWtWOWE4ckwtZ2lqdTU0NWtzd0JaUUk?oc=5",
         "source": "Google News Championship",
+        "publishedAt": "2026-07-28T07:00:00.000Z",
+        "status": "Loan"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [
+          "Portsmouth"
+        ],
+        "title": "Report: Pompey defender to join League One side as loan deal 'agreed' - Portsmouth News",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTDBVaFZ6T1BsLWF1ZVdSZ1V0OVpwM056R1NBczFuYjdlTXN3S1NQaS1yeWp3RWJrTExEdXBYaVBPbGlGa1Fnd0tVOUdyTWdUTzdzWVBwckZJMEF3RC1Kc20tNm9CMzhaWmJDZ2hhcmp6dmwtQXZCSkJSXzkxZTVCSTluNE5sRlVZT1p5a0NOTlBIeFRZVzFaa0poSEc2dk5jUldGUU1tSXA3MHhQYmtCQzZZd2gybFN5RzJFY0w0bUxOMGlD?oc=5",
+        "source": "Google News League One",
         "publishedAt": "2026-07-28T07:00:00.000Z",
         "status": "Loan"
       },
@@ -40760,6 +40705,17 @@
       {
         "division": 2,
         "divisionName": "Championship",
+        "clubs": [],
+        "title": "SUFC News: United transfer target seals £10m move to Championship rivals - thestar.co.uk",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZE8tczZpdnFFN1hJQ3dTQ0xiN1gzVlU1NlhVODdzWkNuTkZFVUFlV0FFUmVBSGJsWk1jbzlPVVNvRjRYZFQ1T2FQQkttMlRDVk12WlRlWXpjMkRRNERUQ1VSRVFpNHV0OC00RlZ1R0t0LV8yRk8xLUw3SEsxRHNfWUVFa1c3QjFsYjB2WHZaZGZTcWhoeHl3TTNDczVNWTBMbFpGeTdKUTNEOUEwZ2ZJbG9uSkM3QQ?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-07-15T07:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
         "clubs": [
           "Wrexham"
         ],
@@ -40824,17 +40780,6 @@
         "source": "Google News League Two",
         "publishedAt": "2026-07-06T07:00:00.000Z",
         "status": "Loan"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [],
-        "title": "Who has your Championship club brought in & let go? - Summer 2026 - BBC",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Wc09UYmRwXzlWX3VZYkgyMGFIa2RkOFZrWFVtdThENDRoT2xlUlhaeW9NOWV6QmNkMEFsLU5YNVV3cHdHVG5hMFBjTE9sSlJTMDJwWFlnVG5FWUFVZG50MnBGRjBhbWc?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-07-05T07:00:00.000Z",
-        "status": "Rumour"
       },
       {
         "division": 2,
@@ -40915,6 +40860,17 @@
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ta2FRMHBkYmdYdXVUbHBWWlZrQ2lCWE0yQ2Y0WnZhU0tZemRvX1Nnd0x1ZExzbEkxMTh1OHhvZ1NybjY0SzdsVzJ6SV9LZXF1enl5TTBBdlRXckpGQ1RvS2Vmd2pRYVZtaGc?oc=5",
         "source": "Google News League Two",
         "publishedAt": "2026-06-26T07:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [],
+        "title": "SUFC News United set for Soumare reunion after Championship transfer return - thestar.co.uk",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPb0hWNjQ1eWZUcHVFaGNRaG5CR0tjU3piamYyYzk0blVkMkJWbkN5NVQ5THJmVHMzMFM1SmlCclowMV9tbGtMZ1pmUE94OEVVUUJIMjA3TFRxOU05VnJSQmt0eVV2Y0xQYW9iX2V0RWRMbGhDSDhOWkpGWnlsUDBmMG4zZGV1N2luWENfOWdPa24zS2hKM1ZUS1ltZkJYU0RBSXQ3cjctMW9CNmdXZkIyUHExZ3hCa2RydUxWNDBSOW5TaUdHd0lwVHRXd0xudTMyYXZYT3E5SGZVZTdmU05oSkt3V1dyTzJqdW1GT1R3dFA5QS1Mbm1qVmdsZlhudVNXWXgtNEZIRQ?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-06-25T07:00:00.000Z",
         "status": "Rumour"
       },
       {
@@ -41014,17 +40970,6 @@
         "source": "Google News League One",
         "publishedAt": "2026-06-16T07:00:00.000Z",
         "status": "Confirmed"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [],
-        "title": "Summer transfer window 2026 dates: When is Deadline Day for Premier League and EFL clubs to sign players? - Sky Sports",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmtWWlR6OENzblJ1VE1LRHdUeXY3N3gtZDZLaF9zZU9jbkRPZF9QTEpHLUJVYkJPRWF2N2QxWEw0aklsYzhySkhaNjVyOEhIa0E0UFdjY2dubExoZVl0ZGZRODVsQ3N3cVZMVDI5NXBPSXpua3VONXRTTm5iWVVlNUswSmI1bS1IYVI0bDk1SWRmWmVEYUx5WG1lYmhIcGdTblNMR2c1WUR0UVdjc1ZRWkU0LXRKYUhUX01OQnE5TUdSdF8xOVRIVTd6WGZYZzdrRHg5TElHMEwzN2JnU2RJNEFCd20zWjg?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-06-15T07:00:00.000Z",
-        "status": "Rumour"
       },
       {
         "division": 2,
@@ -41199,6 +41144,17 @@
       {
         "division": 2,
         "divisionName": "Championship",
+        "clubs": [],
+        "title": "EFL club announce emergency loan deal ahead of title showdown - talkSPORT",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWpBeUk5TDhRaEE4anV4VFpBd2NHM2RSTWZHU1FCeEJMSklsek4tTFh3Vi1KV1JXamc1dGFyYTZLcTlNejdYamZwR2VkZ1FKbk5KMDFFblFPR1k2N25wVUpXQVFJZ2ppc0ZTanlXU3NFLWFIc05OX0N2ejl2SjVGX3Z6X1hCVW5vZ1RiX2FDSEc1RVRwenc?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-04-15T07:00:00.000Z",
+        "status": "Loan"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
         "clubs": [
           "Preston North End",
           "Cambridge United"
@@ -41279,13 +41235,11 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [
-          "Derby County",
-          "Middlesbrough",
           "Wrexham"
         ],
-        "title": "Championship transfer window winners and losers: Middlesbrough, Derby County and Wrexham's business analysed - BBC",
+        "title": "Wrexham transfer news: Deadline day flurry for Red Dragons - BBC",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82MzZYUDQ4Qk1fLWdmTGtIWkZ4STV1QXY2cllMODFjVFZMY3hSZTR6WUFCSzY0eWllMm1rTkgtSzZMM2o4OUY2Q0VZcWROa2xfLTRWR2VLMWZjdnp6bmpfS2RYTHpBUUk?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnaFNqczB1cEpYd0tCbUdWSXc5dUllWmJJOGpzLW94VFB4UEhIem1Sa01HV25GTER3VlVqTVplSkdRS05EWHpuaS1uSVBtSGNwLUx1ZDAybzJqTWN2dk9Kb0h4QTdfVjA?oc=5",
         "source": "Google News Championship",
         "publishedAt": "2026-02-03T08:00:00.000Z",
         "status": "Rumour"
@@ -41294,11 +41248,13 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [
+          "Derby County",
+          "Middlesbrough",
           "Wrexham"
         ],
-        "title": "Wrexham transfer news: Deadline day flurry for Red Dragons - BBC",
+        "title": "Championship transfer window winners and losers: Middlesbrough, Derby County and Wrexham's business analysed - BBC",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnaFNqczB1cEpYd0tCbUdWSXc5dUllWmJJOGpzLW94VFB4UEhIem1Sa01HV25GTER3VlVqTVplSkdRS05EWHpuaS1uSVBtSGNwLUx1ZDAybzJqTWN2dk9Kb0h4QTdfVjA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82MzZYUDQ4Qk1fLWdmTGtIWkZ4STV1QXY2cllMODFjVFZMY3hSZTR6WUFCSzY0eWllMm1rTkgtSzZMM2o4OUY2Q0VZcWROa2xfLTRWR2VLMWZjdnp6bmpfS2RYTHpBUUk?oc=5",
         "source": "Google News Championship",
         "publishedAt": "2026-02-03T08:00:00.000Z",
         "status": "Rumour"
@@ -41525,17 +41481,6 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [],
-        "title": "Who has your Championship club brought in & let go? - January 2026 - BBC",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnYVdYU3o2N0tHQ29jSDdnNmtOTkdSV3lIcGxaSDl0TE5KYXNvSWZYamZORW9VTy1aWldFOElrUk1fZXRJMGkzS2s3aC1tMXMtM1NoNVg3QXYwaUNuMEN0Y2lPZEtUQTA?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-01-27T08:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [],
         "title": "Championship January transfers: Confirmed deals and net spend for 2026 winter window - Sports Mole",
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON0NzdjZ4d1lWRjFBTjl2U25RQm9kOWpidEwzVjZGMUFaVjFmS1QxanE1UVF3czdjUGRic3RoUWdSLUdfcXljM1lnOTVCQ24xdFhJYkNQaHFMc1k3UW1pSEk0aTkxVjlTS2pXdG1jYkhvUm9XN0Q4dHlEX1ZBTWpuT0JjYTh0d051WVRuRU5abE9DOWIwbE5KQ0ViNTlMNFkzYzJEN0FOR1FYLWl6WXkxaEdKNG5SWGdIak1CUmpRMjNGcEczWnJxWGFYQXNqVHUzZ0phNXRyZTBxelIxa3BqUENn?oc=5",
@@ -41688,6 +41633,17 @@
       {
         "division": 2,
         "divisionName": "Championship",
+        "clubs": [],
+        "title": "Championship club wins race to sign Scotland star Lyndon Dykes after 'a host of interest' in striker ahead of World Cup - The Scottish Sun",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZITjhhRUltVWllQy1HcnZPODRZRFNSbnN0VERlZ1ZQX0NjR19jdzRrZWJGMl9faXE2RjQwSUE4bWpIVjh1RWJfTk5DV2kyTW03YzZ5cVlkdXdlNlRSTHFNOUM3Z1ZYVDViUktpSjJvaHFOYUs3RnFlS0ZzN1ZaVVJuWkdBM3ctZG9kOHJicWw2cERCOTNxUFFZbXI5LWNsQWlaWTdodw?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-01-15T08:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
         "clubs": [
           "Middlesbrough"
         ],
@@ -41835,17 +41791,6 @@
       {
         "division": 2,
         "divisionName": "Championship",
-        "clubs": [],
-        "title": "Michail Antonio's Championship transfer edges closer as potential club terminates striker's loan spell - talkSPORT",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSW1kOVZHd3l2OUs1QzR4ZlktLWpRdFFoMHlTYnA5aFhyNzk0dHFiZExINlJCeEJpdk0zaXRRRGQzRkJCR0U1RnEtUUhXZ0VKXzJHbVhNWDJ3SUdsWVU5bXBXSUJxYWxKdzdLbTRvZ3RubTBBWWpyQ1ZteVVUWGMwcnlUZ3N5czJIaVJWMFNPWWQtQ3gtVy1fWnljcw?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-01-02T08:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
         "clubs": [
           "Derby County",
           "Bradford City",
@@ -41936,28 +41881,6 @@
         "source": "Google News Championship",
         "publishedAt": "2025-10-23T07:00:00.000Z",
         "status": "Loan"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [],
-        "title": "Ranking: The 12 most expensive transfers in Championship history - Squawka",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOTRURlRfQXRtTEgxaGNidjdHdU1RTl8xSWJ0X3lYb1p6Z0FnV1ViQXhBWGd5NUQxVG5BVXNHMFp2R0lTWWNCUm0xUmp3bGFZdXJkYmpPQ2dPNEpaM0JaSjNxNVU2bFhVUGtWWFUwZm1rMHBpbHBrY3RJZUo2QTlMdA?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2025-09-16T16:55:12.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [],
-        "title": "Championship transfers: 11 brilliant free agents still available to sign - Planet Football",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSkc3Z1RSelFfeFh2TXN1TTRtQzdkWG5ZS29OQzk5a29YUUgwaWVGQXNzTnFnN3VEcUpZRDNpMDdMZHBDMjZlUWw2Ml9SR1ZoTnVDZy0taG9lblQxS2tiYW81SE9PazhWdlV4VVhrRFRNanRBb2twdWQ5c1dOZTNCZjJWWmQxX3ZWYlJmdWR2MFJESkdDNkZWMkZNLVVXSF94a1c4?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2025-09-03T07:00:00.000Z",
-        "status": "Rumour"
       },
       {
         "division": 2,
@@ -42246,17 +42169,6 @@
       {
         "division": 2,
         "divisionName": "Championship",
-        "clubs": [],
-        "title": "Transfer news: January transfer window 2025 | Championship deals, ins and outs - Sky Sports",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOS1STkQycVFFQUp4VWdYdzNqRE93bDJkblFjWVc5aFlabnhpU0FIVTRmcFFMZDZBU21kY1N1a2JRSzREV2xPMFNLN2J5Skc3NU1VWVlaRjJtZGZHUmFUSjNLblNtRWpMTFExa2psN0N5TDlOb3ZXRDBjS2NqbWM4YUVQS3VMTkhsVG1yYmh0bzExdlNRbEFJRGt3aFJ6X0RKemZEWkl2NHdjbmQ4Q2pHY1RqbGNCWU5zMmdFWi1tMVc?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2025-02-04T08:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
         "clubs": [
           "Middlesbrough"
         ],
@@ -42350,17 +42262,6 @@
       {
         "division": 2,
         "divisionName": "Championship",
-        "clubs": [],
-        "title": "EFL Championship transfers of the season - OneFootball",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hSlZnLXNpcVhZRXd4R1Q3N2szVC01Z1c3LXJUd2lZRjhTQWY5cE1QMGZyZU9uaU9hN2FYeEZiNTdkQVh5SDdlVzN3aGRiWERIQndfM256c0xYZUdsaG1FaVNLNmVFeDREbWpwMzZwQWU1bkEyUWFn?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2023-02-10T16:03:55.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
         "clubs": [
           "Norwich City",
           "Gillingham"
@@ -42426,17 +42327,6 @@
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTE5qOEpDbTZ0QlNXSlhmcTRwcUNpZFltWXJqQ0JyMEwtbU9QRzV6cE5UQVVqOXJ4TS1CcERZZ2FnSnpFM1dMWlFXaDRRa1B6Rkt0SlFRYnhnd1ZzOUdURTZ0NEw4al9SX096SWRLTm1GTC05QnozSVVNdXpJczVnTl8xQ1QzMzcxS2pqOEp1M0QxUkhLX3AyZGtqTVQ5X01TVmh3U3hDMXDSAa4BQVVfeXFMTmY2M3F2VWdNSDlTSUI0YWRzQ2VRXzlxLURsdldKS2xGUHkwS3JxUXpqd1E1Mml0TWpsZ19Mc3Vwb2JXN2Q4VG1kTldnNXI3WThDMkU3a1UwUmtYMi1mOG94ei1Pa0paSDg0b0FaWWVxUHcyUndFUzJyUUpRb2ZVXzF6cDJFdk5qcFhPTHBVQjhlMGtuQUdZbHdQV29ZQ1JNU0VtT1BybGhsMU4tMGFR?oc=5",
         "source": "Google News Championship",
         "publishedAt": "2019-07-10T07:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [],
-        "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTjRESXdPR1l3a0ItLW5rZkJyQlRDbmJoVGI5ME9iTnFmeXRzdXNaSnRPdXhHcHQwNzJqWEF5MjZCb19zZGhwUGZuOFp0S0EwdmhB?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2018-08-30T13:04:49.000Z",
         "status": "Rumour"
       },
       {
@@ -42541,17 +42431,6 @@
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYVE1UQkhNVVBhV0g1UjNoVUN4WlFNblNyd0R5dm5Nd3RzcFFJUzFhOHp5Q2FDNmNsWFE0NE82M01yZFpELTA0bVh3cnNYd1VDejh2dGJabzN3MnJLM3BQWFQzeGNMT1RCanlkVmdxQ2cyWUo1TGJZ?oc=5",
         "source": "Google News Championship",
         "publishedAt": "2017-05-09T06:43:08.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [],
-        "title": "Scottish Championship - Transfers 26/27 - Transfermarkt",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjZNcmJ3OE9GTzBnemE1T2lYX3dmaVdrUmJ6SlNGZzEyUXg2TU90TW9XWnBDbjRMZnRjSDBLUUpxT19VUEVOMkJFU1VRLU1OWGthR1N5RWQ1OFh1SXM3eFk3RTNlWG9VOGNtVlpLdTdyLW51c3M0TUlYLWppc2J1ZlVn?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2017-05-07T01:01:12.000Z",
         "status": "Rumour"
       },
       {
@@ -46158,6 +46037,19 @@
         "division": 3,
         "divisionName": "League One",
         "clubs": [
+          "Leicester City"
+        ],
+        "title": "Former Leicester City favourite close to completing £10m transfer to Championship giants - Leicester Mercury",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRExnUzVLYkxxTnpPaHVydFkxa1V6UUpaVkFtamk3ZmV3UUg2S3lmYl9MRlctSFlNbzVOaXl6VXJtUXlIVkdmU29nNzIxS1k0ZkdfdVFpckRiaDNnUnlHTG1uSEx4ZUtLeHdSY0FHOHc1ZFBsTWJHY3N0aEc1SFd2d0VweHlKMVo2SmNhcF9uenFia1RDaHpaNmdjSTRJTFJ1cE9SWUhNNWPSAa4BQVVfeXFMTVZ6Q1VlNEhac0RDMEdoQzNDMjJ3cDJld2ZYb2M3RHRCaTZiMG9GOWh0QmdKX09IVWZzTkQtVDFVUktnbXkwMFdtYWlyOTZHY3d5R2VOakQ2dmdTcmdtcFh4VjVBeG9tRkZXZmVFSUhISUhsTXdwSDZqNzZ4VHpRVmswRUxuWV9tZ3VaNlBXS1FQSDVsTkk4dDNZTkpXTDlwa1BhMHFqdnlrLXk1c3F3?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-08-14T07:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 3,
+        "divisionName": "League One",
+        "clubs": [
           "Burton Albion",
           "Milton Keynes Dons"
         ],
@@ -46181,19 +46073,6 @@
         "source": "Google News League Two",
         "publishedAt": "2026-08-14T07:00:00.000Z",
         "status": "Loan"
-      },
-      {
-        "division": 3,
-        "divisionName": "League One",
-        "clubs": [
-          "Leicester City"
-        ],
-        "title": "Former Leicester City favourite close to completing £10m transfer to Championship giants - Leicester Mercury",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRExnUzVLYkxxTnpPaHVydFkxa1V6UUpaVkFtamk3ZmV3UUg2S3lmYl9MRlctSFlNbzVOaXl6VXJtUXlIVkdmU29nNzIxS1k0ZkdfdVFpckRiaDNnUnlHTG1uSEx4ZUtLeHdSY0FHOHc1ZFBsTWJHY3N0aEc1SFd2d0VweHlKMVo2SmNhcF9uenFia1RDaHpaNmdjSTRJTFJ1cE9SWUhNNWPSAa4BQVVfeXFMTVZ6Q1VlNEhac0RDMEdoQzNDMjJ3cDJld2ZYb2M3RHRCaTZiMG9GOWh0QmdKX09IVWZzTkQtVDFVUktnbXkwMFdtYWlyOTZHY3d5R2VOakQ2dmdTcmdtcFh4VjVBeG9tRkZXZmVFSUhISUhsTXdwSDZqNzZ4VHpRVmswRUxuWV9tZ3VaNlBXS1FQSDVsTkk4dDNZTkpXTDlwa1BhMHFqdnlrLXk1c3F3?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-08-14T07:00:00.000Z",
-        "status": "Rumour"
       },
       {
         "division": 3,
@@ -46493,12 +46372,12 @@
         "clubs": [
           "Leicester City"
         ],
-        "title": "League One Leicester to sign Premier League player in major coup - talkSPORT",
+        "title": "Leicester City agree loan deal to sign Premier League winger - news.bet365.com",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnZ4WEg5RHZ1RlcyTHd6SEI3bHpaZkhpOXJIazdSNkQ3UFJzd3lfdDRKQS1yTkdvZGpodkJjckJIcU5tSzVzbVc2eDRWSG83Z3hNSDVaTFdOSGFQd2lBTTROeGFPNERBaWNhSHQ5QmdSbHIxdi1tdkNoVmtxcDNwR2tOMHpvaWExdTNKcmpONkNueld3M2c?oc=5",
-        "source": "Google News League One",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMG1SakpZYnBkU2NiVFgzalBZUFkxbUJkZWxBaDY5VEhNUUViNnBGRjdVLV9KVVpTYjhHSzQ3Z0YtMXJ5cnV1Z2Vfdi1tVTVGWlhib25jdnZxWnUycnJFa3RQbVhwMGlJWmVXY0xxa3dWcXRTWXBpUDVPN29lX3ZyS1ZMY3pGeC1sT0RkVGNvSmlCVzlIcEk2Vnp0OXVKaDlMV0pvTXkwZlBieWpiQ3ZKWTdKZkZVVFY1VFE?oc=5",
+        "source": "Google News Championship",
         "publishedAt": "2026-07-30T07:00:00.000Z",
-        "status": "Rumour"
+        "status": "Loan"
       },
       {
         "division": 3,
@@ -46506,12 +46385,12 @@
         "clubs": [
           "Leicester City"
         ],
-        "title": "Leicester City agree loan deal to sign Premier League winger - news.bet365.com",
+        "title": "League One Leicester to sign Premier League player in major coup - talkSPORT",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMG1SakpZYnBkU2NiVFgzalBZUFkxbUJkZWxBaDY5VEhNUUViNnBGRjdVLV9KVVpTYjhHSzQ3Z0YtMXJ5cnV1Z2Vfdi1tVTVGWlhib25jdnZxWnUycnJFa3RQbVhwMGlJWmVXY0xxa3dWcXRTWXBpUDVPN29lX3ZyS1ZMY3pGeC1sT0RkVGNvSmlCVzlIcEk2Vnp0OXVKaDlMV0pvTXkwZlBieWpiQ3ZKWTdKZkZVVFY1VFE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnZ4WEg5RHZ1RlcyTHd6SEI3bHpaZkhpOXJIazdSNkQ3UFJzd3lfdDRKQS1yTkdvZGpodkJjckJIcU5tSzVzbVc2eDRWSG83Z3hNSDVaTFdOSGFQd2lBTTROeGFPNERBaWNhSHQ5QmdSbHIxdi1tdkNoVmtxcDNwR2tOMHpvaWExdTNKcmpONkNueld3M2c?oc=5",
         "source": "Google News League One",
         "publishedAt": "2026-07-30T07:00:00.000Z",
-        "status": "Loan"
+        "status": "Rumour"
       },
       {
         "division": 3,
@@ -48870,17 +48749,6 @@
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV2RLMGxLY1RNc2FCaEtUTzB1WlQ0WS1pN01IMzFILWtRUVBCNHF4S0xMRV9mU3Z1YVh5WXZMUUpERWpCXzdNU19kQ1VQRkM1YjJod3l5Z1BNRzktUFJnOWZzWEdaLVdWdl9CWnlqd0doNGY4X1BDWUdWeEpSM013QmVBZHFGWHMxYjJfVGIzOEg3NEIz?oc=5",
         "source": "Google News League Two",
         "publishedAt": "2026-04-17T07:00:00.000Z",
-        "status": "Loan"
-      },
-      {
-        "division": 4,
-        "divisionName": "League Two",
-        "clubs": [],
-        "title": "EFL club announce emergency loan deal ahead of title showdown - talkSPORT",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWpBeUk5TDhRaEE4anV4VFpBd2NHM2RSTWZHU1FCeEJMSklsek4tTFh3Vi1KV1JXamc1dGFyYTZLcTlNejdYamZwR2VkZ1FKbk5KMDFFblFPR1k2N25wVUpXQVFJZ2ppc0ZTanlXU3NFLWFIc05OX0N2ejl2SjVGX3Z6X1hCVW5vZ1RiX2FDSEc1RVRwenc?oc=5",
-        "source": "Google News League Two",
-        "publishedAt": "2026-04-15T07:00:00.000Z",
         "status": "Loan"
       },
       {
