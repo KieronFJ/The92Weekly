@@ -1,8 +1,36 @@
 {
-  "updatedAt": "2026-12-19T20:19:42.156Z",
+  "updatedAt": "2026-12-19T21:43:07.139Z",
   "sourceCount": 10,
   "byDivision": {
     "1": [
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Arsenal",
+          "Chelsea"
+        ],
+        "title": "Chelsea reach decision on selling Estevao to Arsenal for £90m in January",
+        "summary": "Chelsea have made up their minds on selling Brazil international winger Estevao Willian to Arsenal in the January transfer window.",
+        "link": "https://www.football365.com/news/arsenal-chelsea-estevao-january-transfer-decision-reached",
+        "source": "Football365",
+        "publishedAt": "2026-12-19T21:16:09.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Liverpool",
+          "Manchester United"
+        ],
+        "title": "Watkins attracting Premier League interest - Sunday's gossip",
+        "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "publishedAt": "2026-12-19T20:47:37.000Z",
+        "status": "Rumour"
+      },
       {
         "division": 1,
         "divisionName": "Premier League",
@@ -11,7 +39,7 @@
           "Tottenham"
         ],
         "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-        "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly-contested fixture, to move up to third in the Premier League.",
+        "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
         "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
         "publishedAt": "2026-12-19T20:17:15.000Z",
@@ -550,6 +578,19 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
+          "Liverpool"
+        ],
+        "title": "Liverpool transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN0xSQ1gwWDFfSVQyZUU2Ul8zaEplajRXbkN4bWFxNW9rMkNmbWFMQmxfWWpMemdnV0h6VGdzQnZaY0pFQ2xIVEV2RDNvcVN0TS1LZ2tHbEZKeDV4RFpOcTRHRlBGdjZhVXpfdHJPUGVfd04tckg3Q2pDWW1CdHNjS3psSGRtSlZ2cUREdzR2SXRZWjlBT0I1WTdVeFpWbUtVSkJYWkhVMmxUcTBwelR1NlNETUhjakFxYkdja0dUMmVHWFhfRTdfcG4yZVlvbnhNbTRNY2YyV1llY25qdVhybGh2eFh1T2J4SnpzU0FKcw?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-12-18T15:24:47.000Z",
+        "status": "Loan"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
           "Manchester United"
         ],
         "title": "Bruno Fernandes chooses between Bayern, Saudi as Man Utd reach verdict on selling him in January",
@@ -704,19 +745,6 @@
         "source": "Football365",
         "publishedAt": "2026-12-18T13:53:46.000Z",
         "status": "Rumour"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
-          "Liverpool"
-        ],
-        "title": "Liverpool transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN0xSQ1gwWDFfSVQyZUU2Ul8zaEplajRXbkN4bWFxNW9rMkNmbWFMQmxfWWpMemdnV0h6VGdzQnZaY0pFQ2xIVEV2RDNvcVN0TS1LZ2tHbEZKeDV4RFpOcTRHRlBGdjZhVXpfdHJPUGVfd04tckg3Q2pDWW1CdHNjS3psSGRtSlZ2cUREdzR2SXRZWjlBT0I1WTdVeFpWbUtVSkJYWkhVMmxUcTBwelR1NlNETUhjakFxYkdja0dUMmVHWFhfRTdfcG4yZVlvbnhNbTRNY2YyV1llY25qdVhybGh2eFh1T2J4SnpzU0FKcw?oc=5",
-        "source": "Google News Premier League",
-        "publishedAt": "2026-12-18T13:39:13.000Z",
-        "status": "Loan"
       },
       {
         "division": 1,
@@ -27598,19 +27626,6 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
-          "Chelsea"
-        ],
-        "title": "Axel Disasi to seal third Premier League loan move after brutal Chelsea decision - talkSPORT",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMnRtRDlKSG5CMEVheE9yNEVjMWNLV3JEdmtiRHFKVVJ2YnR4NEJaaU1TU0duSExxVUdUQ0RReTBFcmlpQUg3cDMyenhCSDMycGtHRDViaWF1MWY1SGhWNk00VHR4WW5GMXFWZkl4OUVhZjNEYkRoaTctSGY3eXI3SjBGOGQyVGVUbzNQT2Y1blcwUQ?oc=5",
-        "source": "Google News Premier League",
-        "publishedAt": "2026-08-20T07:00:00.000Z",
-        "status": "Loan"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
           "Manchester City",
           "West Ham United"
         ],
@@ -27620,6 +27635,19 @@
         "source": "Google News Championship",
         "publishedAt": "2026-08-20T07:00:00.000Z",
         "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Chelsea"
+        ],
+        "title": "Axel Disasi to seal third Premier League loan move after brutal Chelsea decision - talkSPORT",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMnRtRDlKSG5CMEVheE9yNEVjMWNLV3JEdmtiRHFKVVJ2YnR4NEJaaU1TU0duSExxVUdUQ0RReTBFcmlpQUg3cDMyenhCSDMycGtHRDViaWF1MWY1SGhWNk00VHR4WW5GMXFWZkl4OUVhZjNEYkRoaTctSGY3eXI3SjBGOGQyVGVUbzNQT2Y1blcwUQ?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-08-20T07:00:00.000Z",
+        "status": "Loan"
       },
       {
         "division": 1,
@@ -54362,6 +54390,17 @@
         "source": "Google News Championship",
         "publishedAt": "2025-10-23T07:00:00.000Z",
         "status": "Loan"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [],
+        "title": "10 free agents EFL Championship clubs could sign right now - Football League World",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZWpyTW05aW9LNnZxSzBzYWIyaTktd0FqdUF1bFQ0UE1fb0JLVzJzVG1aSU11SEVnNlRTWVF1MHlEZU1kRU16dEtJWEV0amdxenZvUGs4azIwdG5DSkVQdmtxRlh3WUxkbVZSWVJUQ3RyUF9Sc0lQZ2dSMDJVa1hCMmhhaTZKS0MwVVpzTmlMMWhURW1PeWlsYkx4bHFpbERyd1lKSFM0Q01FUUxqVVQ4OUcycHZZd1RMNTh3cVJVQWRnOWN6Sk9sdThkanMtSzFuQmhTR3pLU2lOUQ?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2025-10-19T07:00:00.000Z",
+        "status": "Rumour"
       },
       {
         "division": 2,
