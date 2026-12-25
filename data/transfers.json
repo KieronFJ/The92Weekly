@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:44:55.215Z",
+  "updatedAt": "2026-12-25T20:19:25.658Z",
   "sourceCount": 10,
   "byDivision": {
     "1": [
@@ -15,6 +15,20 @@
         "link": "https://footballleagueworld.co.uk/norwich-city-broke-leeds-united-hearts-with-howson-transfer/",
         "source": "Football League World",
         "publishedAt": "2026-12-25T19:00:12.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Crystal Palace",
+          "Everton"
+        ],
+        "title": "Everton agree Crystal Palace signing in bold predicted January transfer window - 3 Added Minutes",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNczdkZ1lCa0ROVmNXMUZnbWtuS0V1M2RsSldvRE8yb1ZGUUxFYTdENmVCRFVSZWNlUlJiUGZPYng2MzZjcTE0Q29iUHYyOWZ2WmRKaHdzM2l1bUZCVkRRTFBSX0hvUUU0WHNZUkhfdWdnX0JVcE1UbjVRNHlULUxwekw5Zko5LUFma1h5ZFlNdlZ4WnpldE9aNWdmVE5ieFJYYUZoWExWQ2pJSnN3eFNQdU1EajhhaWxscmE4?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-12-25T19:00:00.000Z",
         "status": "Rumour"
       },
       {
@@ -78,6 +92,32 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
+          "Arsenal"
+        ],
+        "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move - ESPN",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0o3c2psaFFNSVZnUlljZzJkZEJZd084Vzl0M2lkdkJLOTJ2VXFEVGNUUkc2RTUyMUkyTERnWk9FVU1kMzFZQ0xOT1NtZnV0dnZkTURVU29INWhRR3V4SW9KN3dTazhfN1hUbC1NQzBGMFNZV2I4MkswU1FqSkFmRmY5WWNSTlY4czhmZzVMNFdXMUlCQUpNS1hCWHFrNm9rVkJn?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-12-25T11:27:00.000Z",
+        "status": "Loan"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Arsenal"
+        ],
+        "title": "Arsenal on alert as Real Madrid ‘ready to agree Vinicius Jr loan exit’ - London Evening Standard",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUXo5NlZ2Nzg3bHpWb2tVaGUtY18yRjd1ajhEQlNKMTFHVC0yY0N2aGNpWDA0cTdPQk93bHFTSmUzT0tGS1I4cWxraDdBTTJ1amtwZm10VVc0TXFHYXlCZzRRTXFuQUlsWkJkTFU0Y2RFZ19WMWIwT0tCR3lWU3lLUUVXemd1NUllQ3N2N0FCN0tEdkk0dzBaQkhPeGxFQQ?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-12-25T11:05:01.000Z",
+        "status": "Loan"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
           "Aston Villa"
         ],
         "title": "Aston Villa latest: Buendia pens new Villa deal",
@@ -123,19 +163,6 @@
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWU0yMjBqaVozUDFCSXQ1NXVxSE5HM2FnSVgtb0NNWWZKb0lQTVlScW9TcjhxSDhzeUlmTy1zYkFhbUV2dEx4OTJVYkl0Y0JuVkEyRDZXSWZWTHBCYW80aTFMYlBKV3R2WWctN2JWMnJ5S01rbFNmaXVaajNlU3M4WEVXY1hQQQ?oc=5",
         "source": "Google News Premier League",
         "publishedAt": "2026-12-25T07:58:03.000Z",
-        "status": "Loan"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
-          "Arsenal"
-        ],
-        "title": "Arsenal on alert as Real Madrid ‘ready to agree Vinicius Jr loan exit’ - London Evening Standard",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUXo5NlZ2Nzg3bHpWb2tVaGUtY18yRjd1ajhEQlNKMTFHVC0yY0N2aGNpWDA0cTdPQk93bHFTSmUzT0tGS1I4cWxraDdBTTJ1amtwZm10VVc0TXFHYXlCZzRRTXFuQUlsWkJkTFU0Y2RFZ19WMWIwT0tCR3lWU3lLUUVXemd1NUllQ3N2N0FCN0tEdkk0dzBaQkhPeGxFQQ?oc=5",
-        "source": "Google News Premier League",
-        "publishedAt": "2026-12-25T05:40:06.000Z",
         "status": "Loan"
       },
       {
@@ -332,6 +359,17 @@
         "source": "Google News Premier League",
         "publishedAt": "2026-12-24T15:31:51.000Z",
         "status": "Loan"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [],
+        "title": "How major transfer rule changes will impact Premier League clubs from January 1 - The Mirror",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcWJCZlBVZjI0bEdJZTJJYm5VY2dGc2pmV1R0RDlHUXRBVXhFLU5YMnFQYmE4MjUzVGRueFZ1VldEUGV6UUhLazdRUkZmLWF2WTBtRXZuNGV0WHJJcTVjM0gyNFZzMUNiZjIxYUNwcGtGXzJ4R25MS3pTVFk1cnA4czdvMHM4UDBjWkY2UzA2RFdDN3VaQmlHSlZIbVBSbjVN?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-12-24T15:07:00.000Z",
+        "status": "Rumour"
       },
       {
         "division": 1,
@@ -30558,19 +30596,6 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
-          "Chelsea"
-        ],
-        "title": "Axel Disasi to seal third Premier League loan move after brutal Chelsea decision - talkSPORT",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMnRtRDlKSG5CMEVheE9yNEVjMWNLV3JEdmtiRHFKVVJ2YnR4NEJaaU1TU0duSExxVUdUQ0RReTBFcmlpQUg3cDMyenhCSDMycGtHRDViaWF1MWY1SGhWNk00VHR4WW5GMXFWZkl4OUVhZjNEYkRoaTctSGY3eXI3SjBGOGQyVGVUbzNQT2Y1blcwUQ?oc=5",
-        "source": "Google News Premier League",
-        "publishedAt": "2026-08-20T07:00:00.000Z",
-        "status": "Loan"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
           "Manchester City"
         ],
         "title": "Man City midfielder close to exit as new signing confirmed - Manchester Evening News",
@@ -30579,6 +30604,19 @@
         "source": "Google News League One",
         "publishedAt": "2026-08-20T07:00:00.000Z",
         "status": "Confirmed"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Chelsea"
+        ],
+        "title": "Axel Disasi to seal third Premier League loan move after brutal Chelsea decision - talkSPORT",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMnRtRDlKSG5CMEVheE9yNEVjMWNLV3JEdmtiRHFKVVJ2YnR4NEJaaU1TU0duSExxVUdUQ0RReTBFcmlpQUg3cDMyenhCSDMycGtHRDViaWF1MWY1SGhWNk00VHR4WW5GMXFWZkl4OUVhZjNEYkRoaTctSGY3eXI3SjBGOGQyVGVUbzNQT2Y1blcwUQ?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-08-20T07:00:00.000Z",
+        "status": "Loan"
       },
       {
         "division": 1,
@@ -35997,6 +36035,19 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [
+          "Norwich City"
+        ],
+        "title": "3 goalkeepers Norwich City should turn to after John Victor transfer snub - The72",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOUJTcmxkRHR6a2ZJUEhtVG1VZ2VJWWEzVGhTcFprcU9nS08yYk11X256dXNuQlFaYUxQWTR3dHpXa2NBRmptTHA0VkJ0VlBYdUdObzhKenZuUkNkNEZGd1R2V2dsd2Z0THlLWUlzLTRHaWUySmFLR1RSZFh2RXhhYV9wc0FkRy16RXNN?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-12-25T12:05:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [
           "Lincoln City"
         ],
         "title": "Lincoln City League One Title Winner Pens Deal To 2031 - The Stacey West",
@@ -36043,6 +36094,17 @@
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb2VkdWxmNGtNRDdpWXJfbDgwakQxYmV4eE1GNDdFbmdaVy0yeGJYQTQ5MXJETXVObW1xcW1FSUFOU2NxRU5ydzQzalk2REJ3YjRzdEFCNjRIbktsWmh5a1pGZ0JNUDdxa2ZYMW5qZnY0NGlBbE1PRFJ6NXpUWVJhUVpTUWhwOG1NRFQwamFpU0VMam9kakR3ZHRYSHhhajJBcGowSzgxTHJDYWxXRkFQbktRZFVfRW9xU18tQmt3bWtGVnpGcXRLVEFwa2o2REx3TVpWeDRrdE9hNmRIZ1lz?oc=5",
         "source": "Google News Championship",
         "publishedAt": "2026-12-24T15:57:23.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [],
+        "title": "Harvey Elliott ‘asks to leave’ – with Championship clubs ‘interested’ - This Is Anfield",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnlRZVBGQkxyT2lWSVdVQ09rTWYwc19QZExjby1MUk5jaGFpNFhlZURGQnV0aGlHWVRjVUFkaW9CNWo2Wm1kT3AwUlFaeF8zRzEzNlVHcnBZbUs1Qng5ZElJd19wMktIOXNCQjRsWkxkUk9HSzljOGV3RkdDVlRUUkZGMEVuR3BkUlQzSmI2VkZYa1hIVkE?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-12-24T10:33:48.000Z",
         "status": "Rumour"
       },
       {
@@ -65685,17 +65747,6 @@
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByaFI1NnVQWDd5LVdxcmtWaWF4WWRYX2Itb0xfaWtBSzlKY2duRjFWQ1VfSnFWYXFKeUVDdU01RUFRc2JHOHRtZEpTR3lYTFZKSW5FaDQ1MTJBVTNCb1BFWGUwN1FIbDA?oc=5",
         "source": "Google News League One",
-        "publishedAt": "2026-09-02T07:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 4,
-        "divisionName": "League Two",
-        "clubs": [],
-        "title": "The Wrap: What happened on Transfer Deadline Day - Premier League",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYVRsQ0ZFYzVHTnRpY3dqUVhKZ29jNkRDcWktWWNTdng4OC1QcC1VLXBCXzMzV3d0ZC1hUkx3YUdRT2pEejhSTWRmUHVmRE9CZHRweUw4UlhoM0tjc0ZUcEs1dmxiT2d4T0hwWlY4aFpNOFd0YzhYaW1pZ2lsMTN6NjB2NVhsNkpfNHlqc09VZlhIamcxd2NBNg?oc=5",
-        "source": "Google News League Two",
         "publishedAt": "2026-09-02T07:00:00.000Z",
         "status": "Rumour"
       },
