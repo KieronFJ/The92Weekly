@@ -1,8 +1,63 @@
 {
-  "updatedAt": "2026-12-30T17:36:47.317Z",
+  "updatedAt": "2026-12-30T19:24:51.718Z",
   "sourceCount": 10,
   "byDivision": {
     "1": [
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Liverpool",
+          "Manchester United",
+          "Nottingham Forest"
+        ],
+        "title": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+        "summary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "publishedAt": "2026-12-30T19:11:08.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Chelsea",
+          "Manchester United"
+        ],
+        "title": "Fabrizio Romano reveals Real Madrid decision on selling ex-Chelsea star to Man Utd after &#8216;surprise talks&#8217;",
+        "summary": "Fabrizio Romano has revealed Real Madrid&#8217;s response after &#8220;surprise talks&#8221; with Man Utd over a move for a former Chelsea star in January.",
+        "link": "https://www.football365.com/news/romano-real-madrid-decision-selling-ex-chelsea-star-man-utd-surprise-talks",
+        "source": "Football365",
+        "publishedAt": "2026-12-30T18:24:16.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Manchester United"
+        ],
+        "title": "Rio Ferdinand urges Man Utd to sign &#8216;aggressive geezer&#8217; over Mateta, Watkins or Toney in January",
+        "summary": "Rio Ferdinand has urged Man Utd to sign an &#8220;aggressive geezer&#8221; in January to lead their line as they look to avoid relegation from the Premier League.",
+        "link": "https://www.football365.com/news/rio-ferdinand-man-utd-aggressive-geezer-mateta-watkins-toney",
+        "source": "Football365",
+        "publishedAt": "2026-12-30T18:02:06.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Liverpool"
+        ],
+        "title": "Liverpool's £4.3m striker set for early arrival as two January loan exits could be unlocked - Sports Mole",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNekVTWmNXMTlhWWFoREsxVzJoZWljcktMYV9MdHptVV9HU1Z2SDlxVkxzVkx6amE2LWVCTWVsYVQwejc1RnFuUzNTX2dUbjNyV21NX2puTHJTYXFwMWctSXdndXNtLWQzbjlCRVlrUmViSXhEN3k0Qm1hX1k5Y2FlYUhjWkFGcU1IbTlJNWdyeXdKaXRGY1ZqaHFEdDNua0ZIaXRhQVBVN2ppQ3Y0OGkxMEk4cUJNVEFJckZ1NHdGN2QydlFqS011Szk1cEg0RjNaa2JtMlNuVl9GZGxfb19OMw?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-12-30T17:36:28.000Z",
+        "status": "Rumour"
+      },
       {
         "division": 1,
         "divisionName": "Premier League",
@@ -41,6 +96,19 @@
         "source": "Google News Premier League",
         "publishedAt": "2026-12-30T16:00:37.000Z",
         "status": "Confirmed"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Manchester United"
+        ],
+        "title": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVGxETjVqU2RwQ2J1N2o5MHliQkNSM2lLejh6TGN1UjIyTnZ3R3YyZVlQM0NBZ3dVOXF0Wk5yWHpvRl9zcmpmU2plOXRZeEhULTJuZGo3TDg2ai1SaUZObl9Md2IzUWUzNVU4LXhRWEhoeHhRZDFYb0x5T2F5dGFqZlZRWEhGZE5NTjNLdEpUSFV6bFJFM3BaQnZYU3p5OEJsMTJHS0xNbGlwbzZWM3o5a2FlUEZ1ZEtjaUIzdWxUaEdzNlcyNGMtTGE3N0FnN1pCZnk2TjBoZ1dnQUxyWUhLb0VFYWF0VC1VMDJiZQ?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-12-30T15:55:10.000Z",
+        "status": "Loan"
       },
       {
         "division": 1,
@@ -736,19 +804,6 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
-          "Manchester United"
-        ],
-        "title": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVGxETjVqU2RwQ2J1N2o5MHliQkNSM2lLejh6TGN1UjIyTnZ3R3YyZVlQM0NBZ3dVOXF0Wk5yWHpvRl9zcmpmU2plOXRZeEhULTJuZGo3TDg2ai1SaUZObl9Md2IzUWUzNVU4LXhRWEhoeHhRZDFYb0x5T2F5dGFqZlZRWEhGZE5NTjNLdEpUSFV6bFJFM3BaQnZYU3p5OEJsMTJHS0xNbGlwbzZWM3o5a2FlUEZ1ZEtjaUIzdWxUaEdzNlcyNGMtTGE3N0FnN1pCZnk2TjBoZ1dnQUxyWUhLb0VFYWF0VC1VMDJiZQ?oc=5",
-        "source": "Google News Premier League",
-        "publishedAt": "2026-12-29T18:40:22.000Z",
-        "status": "Loan"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
           "Chelsea",
           "Manchester United"
         ],
@@ -1283,6 +1338,17 @@
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTm9rdk1Ubmw0NWZHSXVVeTVld0k3RXNEZVZ2bnA4eTUzZGw5Vzh3TVgzdm9xb3AwN01CeEdpOVBseF9tOHMtRmhsMGc1anFZeW04ZTVrSDk4YnQ5cGx5ZU1Ka29sMHZoNHU2RG1wUTQ3UDhEUGZrTGk3QndBNXphMHBXS2ZmNEVoVUtReFlpLVJ5WkRuMkpjQ213WnZTNDRjNHFJZkhEZlQ?oc=5",
         "source": "Google News Premier League",
         "publishedAt": "2026-12-28T19:02:55.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [],
+        "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-12-28T18:37:07.000Z",
         "status": "Rumour"
       },
       {
@@ -30159,17 +30225,6 @@
       {
         "division": 1,
         "divisionName": "Premier League",
-        "clubs": [],
-        "title": "TM Deadline Day recap! All the done deals and drama at a glance as window closes - Transfermarkt",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnQ4MDV5NG1LbkFnZU4xQ0RIVmEwM3dMWC1wNEFHX2pqYVo3MUlxUUJ6SzlSMUF4bVBod2ZRVExzckJVOEs4dGhrV3VxV3ZWSTUwS0xxNlczVFVMcm1pb09vNmFhel9sa1VZemdIYmE1Q0xmREZlb2tzMGpfQm1WdHN1MHNNTFRMYXNnQVJURUR6S0VxZU5TMngwRkl3N1ZjOTB1LWJHZnlmLVV4REJhRDN3NGZ5U2hrUElDTmFGa3RJckFf?oc=5",
-        "source": "Google News Premier League",
-        "publishedAt": "2026-09-02T07:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
         "clubs": [
           "Chelsea",
           "Manchester City"
@@ -38636,6 +38691,20 @@
           "Bristol City",
           "Oxford United"
         ],
+        "title": "3 managers Oxford United must consider as Aaron Ramsey makes Bristol City switch",
+        "summary": "Oxford United are on the hunt for a new head coach once again as Aaron Ramsey moves on to Bristol City just months into the job. The post 3 managers Oxford United must consider as Aaron Ramsey makes Bristol City switch appeared first on The72 - Football League",
+        "link": "https://the72.co.uk/2026/12/30/oxford-united-3-head-coaches-to-eye-as-aaron-ramsey-departs/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=oxford-united-3-head-coaches-to-eye-as-aaron-ramsey-departs",
+        "source": "The 72",
+        "publishedAt": "2026-12-30T18:09:20.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [
+          "Bristol City",
+          "Oxford United"
+        ],
         "title": "Bristol City appoint Ramsey as head coach",
         "summary": "Oxford United boss and former Wales captain Aaron Ramsey has been named as the new head coach of Bristol City on a three-and-a-half-year contract.",
         "link": "https://www.skysports.com/football/news/12040/13628262/aaron-ramsey-appointed-bristol-city-head-coach-former-cardiff-city-captain-joins-robins-from-oxford-united",
@@ -38830,6 +38899,17 @@
         "link": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
         "source": "Sky Sports",
         "publishedAt": "2026-12-29T20:42:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [],
+        "title": "Championship news, transfer latest and gossip plus EFL updates from League One and League Two - Sky Sports",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb2VkdWxmNGtNRDdpWXJfbDgwakQxYmV4eE1GNDdFbmdaVy0yeGJYQTQ5MXJETXVObW1xcW1FSUFOU2NxRU5ydzQzalk2REJ3YjRzdEFCNjRIbktsWmh5a1pGZ0JNUDdxa2ZYMW5qZnY0NGlBbE1PRFJ6NXpUWVJhUVpTUWhwOG1NRFQwamFpU0VMam9kakR3ZHRYSHhhajJBcGowSzgxTHJDYWxXRkFQbktRZFVfRW9xU18tQmt3bWtGVnpGcXRLVEFwa2o2REx3TVpWeDRrdE9hNmRIZ1lz?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-12-29T20:41:29.000Z",
         "status": "Rumour"
       },
       {
@@ -58860,19 +58940,6 @@
         "division": 2,
         "divisionName": "Championship",
         "clubs": [
-          "Bolton Wanderers"
-        ],
-        "title": "Bolton news: Canada striker Theo Bair joins on loan from Auxerre - BBC",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52RWZXbkx3R0lELTRRdndnRlFoRkVWZ0paNGUwbE1peWRBZVY1WFFuVHdqbUZEQXNlYXlIWVZUT29YNkFUV2VhekZRMXpfSzVZTW5INHlpWGRlMDB1bE9ZdF9TOXhjeFU?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2026-09-01T07:00:00.000Z",
-        "status": "Loan"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [
           "Burnley"
         ],
         "title": "Burnley: Defender Igor Julio and forward Largie Ramazani arrive - BBC",
@@ -58892,6 +58959,19 @@
         "source": "Google News Championship",
         "publishedAt": "2026-09-01T07:00:00.000Z",
         "status": "Rumour"
+      },
+      {
+        "division": 2,
+        "divisionName": "Championship",
+        "clubs": [
+          "Bolton Wanderers"
+        ],
+        "title": "Bolton news: Canada striker Theo Bair joins on loan from Auxerre - BBC",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52RWZXbkx3R0lELTRRdndnRlFoRkVWZ0paNGUwbE1peWRBZVY1WFFuVHdqbUZEQXNlYXlIWVZUT29YNkFUV2VhekZRMXpfSzVZTW5INHlpWGRlMDB1bE9ZdF9TOXhjeFU?oc=5",
+        "source": "Google News Championship",
+        "publishedAt": "2026-09-01T07:00:00.000Z",
+        "status": "Loan"
       },
       {
         "division": 2,
@@ -61839,17 +61919,6 @@
         "source": "Google News Championship",
         "publishedAt": "2025-10-23T07:00:00.000Z",
         "status": "Loan"
-      },
-      {
-        "division": 2,
-        "divisionName": "Championship",
-        "clubs": [],
-        "title": "10 free agents EFL Championship clubs could sign right now - Football League World",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZWpyTW05aW9LNnZxSzBzYWIyaTktd0FqdUF1bFQ0UE1fb0JLVzJzVG1aSU11SEVnNlRTWVF1MHlEZU1kRU16dEtJWEV0amdxenZvUGs4azIwdG5DSkVQdmtxRlh3WUxkbVZSWVJUQ3RyUF9Sc0lQZ2dSMDJVa1hCMmhhaTZKS0MwVVpzTmlMMWhURW1PeWlsYkx4bHFpbERyd1lKSFM0Q01FUUxqVVQ4OUcycHZZd1RMNTh3cVJVQWRnOWN6Sk9sdThkanMtSzFuQmhTR3pLU2lOUQ?oc=5",
-        "source": "Google News Championship",
-        "publishedAt": "2025-10-19T07:00:00.000Z",
-        "status": "Rumour"
       },
       {
         "division": 2,
@@ -68738,6 +68807,17 @@
         "link": "https://the72.co.uk/2026/11/30/bristol-rovers-managers-to-target-steve-evans-sacking/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bristol-rovers-managers-to-target-steve-evans-sacking",
         "source": "The 72",
         "publishedAt": "2026-11-30T09:30:07.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 4,
+        "divisionName": "League Two",
+        "clubs": [],
+        "title": "Gateshead Secure Double EFL Signing As Club Captain Departs - Football Lowdown",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZJQmlFQVZqQlYzRy16YzdzYWV3cVloUmI1elZMUG5RdWhnZjRKSVFOSEM0bW1ZNk5RUXRPcE5rbzkwc2x3NXMtVTJ3T2FDV1YxcEN6NUlRZHZqdlJWai1vRFllZ0djR3dMTFRuRm9zdHNFOGNOVV96TTkyQllYQXliaF8wTzJNai05a2xrM0JwZw?oc=5",
+        "source": "Google News League Two",
+        "publishedAt": "2026-11-28T08:00:00.000Z",
         "status": "Rumour"
       },
       {
