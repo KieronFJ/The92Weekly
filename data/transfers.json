@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:32:44.319Z",
+  "updatedAt": "2026-12-31T03:13:42.604Z",
   "sourceCount": 10,
   "byDivision": {
     "1": [
@@ -108,6 +108,19 @@
         "source": "Google News Premier League",
         "publishedAt": "2026-12-30T20:39:26.000Z",
         "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
+          "Chelsea"
+        ],
+        "title": "Chelsea wonderkid, 19, to have loan TERMINATED and return to Stamford Bridge - The Sun",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmMzN0RheDdoSTZiSUIyYmVOSTBfa3R0SVlXSnJwLVQ1NkRFZGNlSENERjMtbnAxRWxlcG1nMnVWWTBfRnBYYU1zN1gzS1dST2hpTnJ4M0tlcks4OXZvNmVEMXZ3S01SZDZCWFZGN01VMlRNc0MyYnpXZkxMYUtZMkJDalRXVXpRVm1oSmh0cnkwSjgyQVJIUg?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-12-30T20:30:00.000Z",
+        "status": "Loan"
       },
       {
         "division": 1,
@@ -611,6 +624,17 @@
         "link": "https://footballleagueworld.co.uk/man-city-must-ready-southampton-action-divin-mubama-transfer/",
         "source": "Football League World",
         "publishedAt": "2026-12-30T07:45:18.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [],
+        "title": "Inside the desperation that will shape the January transfer window - The Independent",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkdPWmdwZDd2Tkxya3ZTMHhrV25Ud0pJWklDblhWcFYwU2c3OVIwd2VrVnM3MkNJY3JMVS1KazlLR3hJM0FobXhTY0dxdXZ5Uk5qQlAyRjRHV3lYX3EzUnZuY0d5eGNuZWJReGpMNlZVMXZiWTdhS0ZtX3ExdW5fQmdKcVdqQVBVcTJ2elJyMzJIXzBSZVZaYzJWa01fUmJ5UFdfWTgxeUI?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-12-30T07:45:00.000Z",
         "status": "Rumour"
       },
       {
@@ -1342,17 +1366,6 @@
         "link": "https://www.football365.com/news/man-utd-transfer-juventus-swap-deal-kelly-dorgu",
         "source": "Football365",
         "publishedAt": "2026-12-29T07:42:08.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [],
-        "title": "Inside the desperation that will shape the January transfer window - The Independent",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkdPWmdwZDd2Tkxya3ZTMHhrV25Ud0pJWklDblhWcFYwU2c3OVIwd2VrVnM3MkNJY3JMVS1KazlLR3hJM0FobXhTY0dxdXZ5Uk5qQlAyRjRHV3lYX3EzUnZuY0d5eGNuZWJReGpMNlZVMXZiWTdhS0ZtX3ExdW5fQmdKcVdqQVBVcTJ2elJyMzJIXzBSZVZaYzJWa01fUmJ5UFdfWTgxeUI?oc=5",
-        "source": "Google News Premier League",
-        "publishedAt": "2026-12-29T07:24:00.000Z",
         "status": "Rumour"
       },
       {
@@ -30210,6 +30223,20 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
+          "Chelsea",
+          "Manchester City"
+        ],
+        "title": "Transfer Deadline Day: Man City sign Fernández, Camara to Chelsea deal collapses - as it happened - ESPN",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeXdyUEZsQ0ZlQ2tZTktRc0F5NXBCUmdzNFE5WmIwXzF2YzRPeWJ3SkhfMHBCSnVzREFrV19CZFE4U2YxNF9BRENEVFl3ZlFSa2h0X01GYTNvWTdiRmZNLVN4VEZTYl9JbHdtMUx0UEdHR3lLa2lvYUFmeXBrT2VTWVgyUVdSUVVDalplT2kwbUF1WHhBVDd6NkxaanNnWldZV0phd2pYU2RMX0JVUnJCak1KYmVqS2EzWlg4aGYyN0hOcGVjRjFzNkhVYUh4THBN?oc=5",
+        "source": "Google News Premier League",
+        "publishedAt": "2026-09-02T07:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
           "Liverpool"
         ],
         "title": "Every Premier League transfer on deadline day as Liverpool confirms last-minute deal - Liverpool.com",
@@ -30291,31 +30318,6 @@
         "title": "How Everton's deadline day debacle leaves owners facing fan mutiny - BBC",
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iMkVrcFpWa3JybWZqZFdiOWU5OFgxekV1Q1QwckFiek1nX0l2ODN5UGRYZi1vS3FzNVBQcGRlY3BLamZzREhXSzhyUVU4RW1yZlpYQUMtMkdpLXFpX08ySzA0R3Q2SWM?oc=5",
-        "source": "Google News Premier League",
-        "publishedAt": "2026-09-02T07:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [],
-        "title": "Premier League Deadline Day 2026: Every Done Deal, Ins and Outs - football360.com.au",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpdFl1VUNpMk9RQ25aa29xTFdUX09xNWNjTUNMOURKaU00aG51M2FldVV6bEYzdkNHZzgzS3htbW9CS21VdFlyN3ZWTzFMa3FndURYc0VWYzBRMzdISmp0cUM4QjQxSFhPOUhEMFNuR09NTzdtVEJmM0xQaw?oc=5",
-        "source": "Google News Premier League",
-        "publishedAt": "2026-09-02T07:00:00.000Z",
-        "status": "Rumour"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
-          "Chelsea",
-          "Manchester City"
-        ],
-        "title": "Transfer Deadline Day: Man City sign Fernández, Camara to Chelsea deal collapses - as it happened - ESPN",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeXdyUEZsQ0ZlQ2tZTktRc0F5NXBCUmdzNFE5WmIwXzF2YzRPeWJ3SkhfMHBCSnVzREFrV19CZFE4U2YxNF9BRENEVFl3ZlFSa2h0X01GYTNvWTdiRmZNLVN4VEZTYl9JbHdtMUx0UEdHR3lLa2lvYUFmeXBrT2VTWVgyUVdSUVVDalplT2kwbUF1WHhBVDd6NkxaanNnWldZV0phd2pYU2RMX0JVUnJCak1KYmVqS2EzWlg4aGYyN0hOcGVjRjFzNkhVYUh4THBN?oc=5",
         "source": "Google News Premier League",
         "publishedAt": "2026-09-02T07:00:00.000Z",
         "status": "Rumour"
@@ -36269,25 +36271,25 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
-          "Tottenham"
+          "Tottenham",
+          "Mansfield Town"
         ],
-        "title": "Tottenham close to double deal in final hours of January transfer window - Football London",
+        "title": "Mansfield Town sign Tyler Roberts and get Tottenham's George Abbott on loan - BBC",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkR6UHFnaTF5WFEzNi1NZzIydUY4YjRQWlRMNmRuRl9wM0lvTWNIYnZGbHpaTVdOQVRQczRINHlNQzYzTUFmZXNmQjNaY1pGUUE2WUtmci1EX1RHRlA2dFN1d0Z4NW5WeENfenBfVDN0S255eEhyczVuU0M2MGxYeHhEZzM0a2FaRk93VU5JZ2w3eDhfYjhzN04ycmNiU0lEZWhybDJKX0bSAa4BQVVfeXFMTWJlY0lwVXZHS0JEZVlHRHQ3QUsybWx3UXFkWlA4Rlc0cnNSalpXbnRpS1NoNERldGRWYlkzYW42WE1oTUJFZEQ0TGU1QWpibWZJZk43LVAyOXFYSThDelF3R3lMbk9iR3E1STJwNkJSVnNlLUtRQlp3d00tZGxrT1FCeFNZc0VmMWZ4czZvUVNVeFJSRzR6cm1RNnVDNHBDdVFHUXJXc25PZk5pdUtn?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFME5kajM5bVp6LU1mS3BSNHJ0ZmtnNzhQRlNFMDBNZnhhdTRybDBTQTF2TGFvSzMtdWRmR1VhTVJxYktobml1ck9GdFdVZXBSRzVEWnFLOVUySXM4Q1VBd2dDU0tjbGM?oc=5",
         "source": "Google News League One",
         "publishedAt": "2026-02-02T08:00:00.000Z",
-        "status": "Rumour"
+        "status": "Loan"
       },
       {
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
-          "Aston Villa",
-          "Stockport County"
+          "Manchester United"
         ],
-        "title": "Louie Barry: Stockport County re-sign Aston Villa forward for third loan spell - BBC",
+        "title": "Manchester United transfer deadline day: Signings, exits and loan deals - BBC",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RQ2pQNDh5MmxTSndnbGU4U0stbDVISm1mbEJ0dGRDc1Q0dXViTEk1SVR6aGxKdlFFdEM0U1lCdVpnWUc2ZlozTXdKQUV4OW5LQWZ1dU0tN3ZDNFQyT1EzS19LSXF5WVU?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0UE13TlhIZjJiLTZnTHRRYm1vVmR1Vm95MzI3NkRkVkNnUGdkamQtcnlBWV9XQkIwTlo3aHpUbU1UNzJLQlFfbzZFdVRzODYzY2wyeXVnV3B4YThXWDg4SUlkbWo1RTg?oc=5",
         "source": "Google News League One",
         "publishedAt": "2026-02-02T08:00:00.000Z",
         "status": "Loan"
@@ -36309,6 +36311,19 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
+          "Tottenham"
+        ],
+        "title": "Tottenham close to double deal in final hours of January transfer window - Football London",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkR6UHFnaTF5WFEzNi1NZzIydUY4YjRQWlRMNmRuRl9wM0lvTWNIYnZGbHpaTVdOQVRQczRINHlNQzYzTUFmZXNmQjNaY1pGUUE2WUtmci1EX1RHRlA2dFN1d0Z4NW5WeENfenBfVDN0S255eEhyczVuU0M2MGxYeHhEZzM0a2FaRk93VU5JZ2w3eDhfYjhzN04ycmNiU0lEZWhybDJKX0bSAa4BQVVfeXFMTWJlY0lwVXZHS0JEZVlHRHQ3QUsybWx3UXFkWlA4Rlc0cnNSalpXbnRpS1NoNERldGRWYlkzYW42WE1oTUJFZEQ0TGU1QWpibWZJZk43LVAyOXFYSThDelF3R3lMbk9iR3E1STJwNkJSVnNlLUtRQlp3d00tZGxrT1FCeFNZc0VmMWZ4czZvUVNVeFJSRzR6cm1RNnVDNHBDdVFHUXJXc25PZk5pdUtn?oc=5",
+        "source": "Google News League Two",
+        "publishedAt": "2026-02-02T08:00:00.000Z",
+        "status": "Rumour"
+      },
+      {
+        "division": 1,
+        "divisionName": "Premier League",
+        "clubs": [
           "Manchester United"
         ],
         "title": "Man United confirm transfer seconds before deadline with two more expected - Manchester Evening News",
@@ -36322,25 +36337,12 @@
         "division": 1,
         "divisionName": "Premier League",
         "clubs": [
-          "Tottenham",
-          "Mansfield Town"
+          "Aston Villa",
+          "Stockport County"
         ],
-        "title": "Mansfield Town sign Tyler Roberts and get Tottenham's George Abbott on loan - BBC",
+        "title": "Louie Barry: Stockport County re-sign Aston Villa forward for third loan spell - BBC",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFME5kajM5bVp6LU1mS3BSNHJ0ZmtnNzhQRlNFMDBNZnhhdTRybDBTQTF2TGFvSzMtdWRmR1VhTVJxYktobml1ck9GdFdVZXBSRzVEWnFLOVUySXM4Q1VBd2dDU0tjbGM?oc=5",
-        "source": "Google News League One",
-        "publishedAt": "2026-02-02T08:00:00.000Z",
-        "status": "Loan"
-      },
-      {
-        "division": 1,
-        "divisionName": "Premier League",
-        "clubs": [
-          "Manchester United"
-        ],
-        "title": "Manchester United transfer deadline day: Signings, exits and loan deals - BBC",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0UE13TlhIZjJiLTZnTHRRYm1vVmR1Vm95MzI3NkRkVkNnUGdkamQtcnlBWV9XQkIwTlo3aHpUbU1UNzJLQlFfbzZFdVRzODYzY2wyeXVnV3B4YThXWDg4SUlkbWo1RTg?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RQ2pQNDh5MmxTSndnbGU4U0stbDVISm1mbEJ0dGRDc1Q0dXViTEk1SVR6aGxKdlFFdEM0U1lCdVpnWUc2ZlozTXdKQUV4OW5LQWZ1dU0tN3ZDNFQyT1EzS19LSXF5WVU?oc=5",
         "source": "Google News League One",
         "publishedAt": "2026-02-02T08:00:00.000Z",
         "status": "Loan"
